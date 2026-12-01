@@ -1,0 +1,450 @@
+slug,name_uk,name_en,aliases_uk,category,fdc_id,fdc_description,fdc_data_type,kcal_100,protein_100,fat_100,carbs_100,kcal_source,portions,default_grams
+buckwheat,Гречка,Buckwheat,гречка суха|ядриця|гречана крупа,крупи,170286,Buckwheat,sr_legacy_food,343,13.25,3.4,71.5,1008,"[{""label_uk"":""1 ст. л."",""grams"":15},{""label_uk"":""1 склянка"",""grams"":170}]",15
+buckwheat_roasted_dry,Гречка смажена суха,"Buckwheat groats, roasted, dry",ядриця смажена,крупи,170685,"Buckwheat groats, roasted, dry",sr_legacy_food,346,11.73,2.71,74.95,1008,"[{""label_uk"":""1 склянка"",""grams"":170}]",170
+buckwheat_cooked,Гречка варена,"Buckwheat groats, cooked",гречана каша,крупи,170686,"Buckwheat groats, roasted, cooked",sr_legacy_food,92,3.38,0.62,19.94,1008,"[{""label_uk"":""1 порція"",""grams"":150},{""label_uk"":""1 ст. л."",""grams"":25}]",150
+buckwheat_flour,Борошно гречане,Buckwheat flour,,борошно,170687,"Buckwheat flour, whole-groat",sr_legacy_food,335,12.62,3.1,70.59,1008,"[{""label_uk"":""1 ст. л."",""grams"":10},{""label_uk"":""1 склянка"",""grams"":120}]",10
+rice_white_dry,Рис білий сухий,"White rice, raw",рис довгозерний,крупи,168877,"Rice, white, long-grain, regular, raw, enriched",sr_legacy_food,365,7.13,0.66,79.95,1008,"[{""label_uk"":""1 ст. л."",""grams"":15},{""label_uk"":""1 склянка"",""grams"":185}]",15
+rice_white_cooked,Рис білий варений,"White rice, cooked",рис варений,крупи,168930,"Rice, white, medium-grain, cooked, unenriched",sr_legacy_food,130,2.38,0.21,28.59,1008,"[{""label_uk"":""1 порція"",""grams"":150},{""label_uk"":""1 ст. л."",""grams"":25}]",150
+rice_round_dry,Рис круглозерний сухий,"Short-grain rice, raw",рис для плову|рис для суші,крупи,168931,"Rice, white, short-grain, raw, unenriched",sr_legacy_food,358,6.5,0.52,79.15,1008,"[{""label_uk"":""1 склянка"",""grams"":200}]",200
+rice_brown_dry,Рис бурий сухий,"Brown rice, raw",коричневий рис|нешліфований рис,крупи,169703,"Rice, brown, long-grain, raw (Includes foods for USDA's Food Distribution Program)",sr_legacy_food,367,7.54,3.2,76.25,1008,"[{""label_uk"":""1 склянка"",""grams"":190}]",190
+rice_brown_cooked,Рис бурий варений,"Brown rice, cooked",коричневий рис варений,крупи,169704,"Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)",sr_legacy_food,123,2.74,0.97,25.58,1008,"[{""label_uk"":""1 порція"",""grams"":150}]",150
+oats_dry,Вівсяні пластівці,"Rolled oats, dry",вівсянка|геркулес,крупи,173904,"Cereals, oats, regular and quick, not fortified, dry",sr_legacy_food,379,13.15,6.52,67.7,1008,"[{""label_uk"":""1 ст. л."",""grams"":10},{""label_uk"":""1 склянка"",""grams"":90}]",10
+oatmeal_water,Вівсяна каша на воді,Oatmeal cooked with water,вівсянка на воді,каші,173905,"Cereals, oats, regular and quick, unenriched, cooked with water (includes boiling and microwaving), without salt",sr_legacy_food,71,2.54,1.52,12,1008,"[{""label_uk"":""1 порція"",""grams"":250}]",250
+millet_dry,Пшоно сухе,"Millet, raw",пшоняна крупа,крупи,169702,"Millet, raw",sr_legacy_food,378,11.02,4.22,72.85,1008,"[{""label_uk"":""1 склянка"",""grams"":200}]",200
+millet_cooked,Пшоняна каша на воді,"Millet, cooked",пшоно варене,каші,168871,"Millet, cooked",sr_legacy_food,119,3.51,1,23.67,1008,"[{""label_uk"":""1 порція"",""grams"":200}]",200
+barley_pearl_dry,Перлова крупа суха,"Pearl barley, raw",перловка,крупи,170284,"Barley, pearled, raw",sr_legacy_food,352,9.91,1.16,77.72,1008,"[{""label_uk"":""1 склянка"",""grams"":200}]",200
+barley_pearl_cooked,Перлова каша,"Pearl barley, cooked",перловка варена,каші,170285,"Barley, pearled, cooked",sr_legacy_food,123,2.26,0.44,28.22,1008,"[{""label_uk"":""1 порція"",""grams"":200}]",200
+bulgur_dry,Булгур сухий,"Bulgur, dry",,крупи,170688,"Bulgur, dry",sr_legacy_food,342,12.29,1.33,75.87,1008,"[{""label_uk"":""1 склянка"",""grams"":140}]",140
+bulgur_cooked,Булгур варений,"Bulgur, cooked",,крупи,170287,"Bulgur, cooked",sr_legacy_food,83,3.08,0.24,18.58,1008,"[{""label_uk"":""1 порція"",""grams"":180}]",180
+couscous_dry,Кускус сухий,"Couscous, dry",,крупи,169699,"Couscous, dry",sr_legacy_food,376,12.76,0.64,77.43,1008,"[{""label_uk"":""1 склянка"",""grams"":170}]",170
+couscous_cooked,Кускус готовий,"Couscous, cooked",,крупи,169700,"Couscous, cooked",sr_legacy_food,112,3.79,0.16,23.22,1008,"[{""label_uk"":""1 порція"",""grams"":160}]",160
+semolina_dry,Манна крупа,Semolina,манка,крупи,168933,"Semolina, unenriched",sr_legacy_food,360,12.68,1.05,72.83,1008,"[{""label_uk"":""1 ст. л."",""grams"":12},{""label_uk"":""1 склянка"",""grams"":160}]",12
+semolina_cooked,Манна каша на воді,Farina cooked with water,манка варена,каші,171659,"Cereals, farina, enriched, assorted brands including CREAM OF WHEAT, quick (1-3 minutes), cooked with water, without salt",sr_legacy_food,55,1.82,0.34,10.92,1008,"[{""label_uk"":""1 порція"",""grams"":250}]",250
+quinoa_dry,Кіноа суха,"Quinoa, uncooked",кінва,крупи,168874,"Quinoa, uncooked",sr_legacy_food,368,14.12,6.07,64.16,1008,"[{""label_uk"":""1 склянка"",""grams"":170}]",170
+quinoa_cooked,Кіноа варена,"Quinoa, cooked",,крупи,168917,"Quinoa, cooked",sr_legacy_food,120,4.4,1.92,21.3,1008,"[{""label_uk"":""1 порція"",""grams"":150}]",150
+corn_grits_dry,Кукурудзяна крупа,"Corn grits, dry",кукурудзяна каша суха|полента,крупи,171670,"Cereals, corn grits, yellow, regular and quick, unenriched, dry",sr_legacy_food,371,8.8,1.2,79.6,1008,"[{""label_uk"":""1 склянка"",""grams"":160}]",160
+corn_grits_cooked,Кукурудзяна каша на воді,"Corn grits, cooked",мамалига|полента варена,каші,171672,"Cereals, corn grits, yellow, regular and quick, enriched, cooked with water, without salt",sr_legacy_food,65,1.23,0.39,13.86,1008,"[{""label_uk"":""1 порція"",""grams"":250}]",250
+flour_wheat,Борошно пшеничне,"Wheat flour, all-purpose",мука,борошно,168894,"Wheat flour, white, all-purpose, enriched, bleached",sr_legacy_food,364,10.33,0.98,76.31,1008,"[{""label_uk"":""1 ст. л."",""grams"":10},{""label_uk"":""1 склянка"",""grams"":130}]",10
+cornmeal,Борошно кукурудзяне,Cornmeal,,борошно,169697,"Cornmeal, whole-grain, yellow",sr_legacy_food,362,8.12,3.59,76.89,1008,"[{""label_uk"":""1 ст. л."",""grams"":10}]",10
+pasta_dry,Макарони сухі,"Pasta, dry",спагеті|паста|вермішель,макарони,169736,"Pasta, dry, enriched",sr_legacy_food,371,13.04,1.51,74.67,1008,"[{""label_uk"":""1 порція"",""grams"":80}]",80
+pasta_cooked,Макарони варені,"Pasta, cooked",спагеті варені|паста варена,макарони,169737,"Pasta, cooked, enriched, without added salt",sr_legacy_food,158,5.8,0.93,30.86,1008,"[{""label_uk"":""1 порція"",""grams"":200}]",200
+egg_noodles_cooked,Яєчна локшина варена,"Egg noodles, cooked",локшина,макарони,168919,"Noodles, egg, cooked, enriched, with added salt",sr_legacy_food,138,4.54,2.07,25.16,1008,"[{""label_uk"":""1 порція"",""grams"":160}]",160
+rice_noodles_cooked,Рисова локшина варена,"Rice noodles, cooked",фунчоза,макарони,168914,"Rice noodles, cooked",sr_legacy_food,108,1.79,0.2,24.01,1008,"[{""label_uk"":""1 порція"",""grams"":170}]",170
+bread_white,Хліб білий,White bread,батон|хліб пшеничний,хліб,174924,"Bread, white, commercially prepared (includes soft bread crumbs)",sr_legacy_food,266,8.85,3.33,49.42,1008,"[{""label_uk"":""1 скибка"",""grams"":30},{""label_uk"":""1 батон"",""grams"":400}]",30
+bread_wholewheat,Хліб цільнозерновий,Whole-wheat bread,хліб з висівками,хліб,172688,"Bread, whole-wheat, commercially prepared",sr_legacy_food,252,12.45,3.5,42.71,1008,"[{""label_uk"":""1 скибка"",""grams"":30}]",30
+bread_rye,Хліб житній,Rye bread,чорний хліб|бородинський,хліб,172684,"Bread, rye",sr_legacy_food,259,8.5,3.3,48.3,1008,"[{""label_uk"":""1 скибка"",""grams"":30}]",30
+bun,Булочка,Dinner roll,булка,хліб,172793,"Rolls, dinner, plain, commercially prepared (includes brown-and-serve)",sr_legacy_food,310,10.86,6.47,52.04,1008,"[{""label_uk"":""1 шт."",""grams"":50}]",50
+burger_bun,Булочка для бургера,Hamburger bun,,хліб,172796,"Rolls, hamburger or hotdog, plain",sr_legacy_food,279,9.77,3.91,50.12,1008,"[{""label_uk"":""1 шт."",""grams"":60}]",60
+pita,Піта,Pita bread,пита,хліб,174915,"Bread, pita, white, enriched",sr_legacy_food,275,9.1,1.2,55.7,1008,"[{""label_uk"":""1 шт."",""grams"":60}]",60
+lavash,Лаваш тонкий,Flour tortilla,тортилья пшенична,хліб,173242,"Tortillas, ready-to-bake or -fry, flour, without added calcium",sr_legacy_food,325,8.7,7.1,55.6,1008,"[{""label_uk"":""1 шт."",""grams"":50}]",50
+crispbread_rye,Хлібці житні,Rye crispbread,хлібці,хліб,172739,"Crackers, crispbread, rye",sr_legacy_food,366,7.9,1.3,82.2,1008,"[{""label_uk"":""1 шт."",""grams"":10}]",10
+crackers,Крекери,Saltine crackers,галети,хліб,172746,"Crackers, saltines (includes oyster, soda, soup)",sr_legacy_food,418,9.46,8.64,74.05,1008,"[{""label_uk"":""1 шт."",""grams"":3}]",3
+croissant,Круасан,"Croissant, butter",,випічка,174987,"Croissants, butter",sr_legacy_food,406,8.2,21,45.8,1008,"[{""label_uk"":""1 шт."",""grams"":60}]",60
+bagel,Бейгл,Bagel,бублик,хліб,175049,"Bagels, plain, enriched, without calcium propionate (includes onion, poppy, sesame)",sr_legacy_food,275,10.5,1.6,53.4,1008,"[{""label_uk"":""1 шт."",""grams"":100}]",100
+breadcrumbs,Панірувальні сухарі,Bread crumbs,сухарі,хліб,174928,"Bread, crumbs, dry, grated, plain",sr_legacy_food,395,13.35,5.3,71.98,1008,"[{""label_uk"":""1 ст. л."",""grams"":10}]",10
+peas_split_cooked,Горох варений,"Split peas, cooked",горохова каша,бобові,172429,"Peas, split, mature seeds, cooked, boiled, without salt",sr_legacy_food,118,8.34,0.39,21.1,1008,"[{""label_uk"":""1 порція"",""grams"":200}]",200
+lentils_dry,Сочевиця суха,"Lentils, raw",,бобові,172420,"Lentils, raw",sr_legacy_food,352,24.63,1.06,63.35,1008,"[{""label_uk"":""1 склянка"",""grams"":190}]",190
+lentils_cooked,Сочевиця варена,"Lentils, cooked",,бобові,172421,"Lentils, mature seeds, cooked, boiled, without salt",sr_legacy_food,116,9.02,0.38,20.13,1008,"[{""label_uk"":""1 порція"",""grams"":200}]",200
+chickpeas_dry,Нут сухий,"Chickpeas, raw",,бобові,173756,"Chickpeas (garbanzo beans, bengal gram), mature seeds, raw",sr_legacy_food,378,20.47,6.04,62.95,1008,"[{""label_uk"":""1 склянка"",""grams"":200}]",200
+chickpeas_cooked,Нут варений,"Chickpeas, cooked",,бобові,173757,"Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",sr_legacy_food,164,8.86,2.59,27.42,1008,"[{""label_uk"":""1 порція"",""grams"":160}]",160
+beans_red_dry,Квасоля червона суха,"Red kidney beans, raw",,бобові,173744,"Beans, kidney, red, mature seeds, raw",sr_legacy_food,337,22.53,1.06,61.29,1008,"[{""label_uk"":""1 склянка"",""grams"":185}]",185
+beans_red_cooked,Квасоля червона варена,"Red kidney beans, cooked",,бобові,175194,"Beans, kidney, red, mature seeds, cooked, boiled, without salt",sr_legacy_food,127,8.67,0.5,22.8,1008,"[{""label_uk"":""1 порція"",""grams"":180}]",180
+beans_white_dry,Квасоля біла суха,"White beans, raw",,бобові,175202,"Beans, white, mature seeds, raw",sr_legacy_food,333,23.36,0.85,60.27,1008,"[{""label_uk"":""1 склянка"",""grams"":200}]",200
+beans_white_cooked,Квасоля біла варена,"White beans, cooked",,бобові,175203,"Beans, white, mature seeds, cooked, boiled, without salt",sr_legacy_food,139,9.73,0.35,25.09,1008,"[{""label_uk"":""1 порція"",""grams"":180}]",180
+milk_whole,"Молоко 3,2 %",Whole milk 3.25%,молоко,молочні,171265,"Milk, whole, 3.25% milkfat, with added vitamin D",sr_legacy_food,61,3.15,3.25,4.8,1008,"[{""label_uk"":""1 склянка"",""grams"":250},{""label_uk"":""100 мл"",""grams"":100}]",250
+milk_2,"Молоко 2,5 %",Milk 2%,"молоко 2,5",молочні,171267,"Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",sr_legacy_food,50,3.3,1.98,4.8,1008,"[{""label_uk"":""1 склянка"",""grams"":250},{""label_uk"":""100 мл"",""grams"":100}]",250
+milk_1,Молоко 1 %,Milk 1%,,молочні,170872,"Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",sr_legacy_food,42,3.37,0.97,4.99,1008,"[{""label_uk"":""1 склянка"",""grams"":250}]",250
+milk_skim,Молоко знежирене,Skim milk,,молочні,171269,"Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",sr_legacy_food,34,3.37,0.08,4.96,1008,"[{""label_uk"":""1 склянка"",""grams"":250}]",250
+kefir,Кефір 1 %,"Kefir, lowfat",кефір,молочні,170904,"Kefir, lowfat, plain, LIFEWAY",sr_legacy_food,43,3.79,1.02,4.77,1008,"[{""label_uk"":""1 склянка"",""grams"":250}]",250
+buttermilk,Маслянка,"Buttermilk, lowfat",,молочні,170874,"Milk, buttermilk, fluid, cultured, lowfat",sr_legacy_food,40,3.31,1.07,4.79,1008,"[{""label_uk"":""1 склянка"",""grams"":250}]",250
+yogurt_plain,Йогурт натуральний,"Plain yogurt, whole milk",йогурт без цукру,молочні,171284,"Yogurt, plain, whole milk",sr_legacy_food,61,3.47,3.25,4.66,1008,"[{""label_uk"":""1 баночка"",""grams"":125},{""label_uk"":""1 ст. л."",""grams"":20}]",125
+yogurt_lowfat,Йогурт натуральний нежирний,"Plain yogurt, low fat",,молочні,170886,"Yogurt, plain, low fat",sr_legacy_food,63,5.25,1.55,7.04,1008,"[{""label_uk"":""1 баночка"",""grams"":125}]",125
+yogurt_greek,Грецький йогурт,"Greek yogurt, plain, lowfat",,молочні,170903,"Yogurt, Greek, plain, lowfat",sr_legacy_food,73,9.95,1.92,3.94,1008,"[{""label_uk"":""1 баночка"",""grams"":150},{""label_uk"":""1 ст. л."",""grams"":20}]",150
+yogurt_greek_0,Грецький йогурт 0 %,"Greek yogurt, nonfat",,молочні,170894,"Yogurt, Greek, plain, nonfat (Includes foods for USDA's Food Distribution Program)",sr_legacy_food,59,10.19,0.39,3.6,1008,"[{""label_uk"":""1 баночка"",""grams"":150}]",150
+yogurt_fruit,Йогурт фруктовий,"Fruit yogurt, low fat",,молочні,171285,"Yogurt, fruit, low fat, 10 grams protein per 8 ounce",sr_legacy_food,102,4.37,1.08,19.05,1008,"[{""label_uk"":""1 баночка"",""grams"":125}]",125
+cottage_cheese,Сир кисломолочний 5 %,"Cottage cheese, creamed",творог|сир домашній|кисломолочний сир,молочні,172179,"Cheese, cottage, creamed, large or small curd",sr_legacy_food,98,11.12,4.3,3.38,1008,"[{""label_uk"":""1 ст. л."",""grams"":25},{""label_uk"":""1 пачка"",""grams"":200}]",25
+cottage_cheese_2,Сир кисломолочний 2 %,"Cottage cheese, lowfat 2%",творог нежирний,молочні,172182,"Cheese, cottage, lowfat, 2% milkfat",sr_legacy_food,81,10.45,2.27,4.76,1008,"[{""label_uk"":""1 пачка"",""grams"":200}]",200
+cottage_cheese_0,Сир кисломолочний знежирений,"Cottage cheese, nonfat",творог 0,молочні,172181,"Cheese, cottage, nonfat, uncreamed, dry, large or small curd",sr_legacy_food,72,10.34,0.29,6.66,1008,"[{""label_uk"":""1 пачка"",""grams"":200}]",200
+sour_cream,Сметана 20 %,Sour cream,сметана,молочні,171257,"Cream, sour, cultured",sr_legacy_food,198,2.44,19.35,4.63,1008,"[{""label_uk"":""1 ст. л."",""grams"":20},{""label_uk"":""1 ч. л."",""grams"":7}]",20
+sour_cream_light,Сметана 10 %,"Sour cream, light",сметана нежирна,молочні,173443,"Sour cream, light",sr_legacy_food,136,3.5,10.6,7.1,1008,"[{""label_uk"":""1 ст. л."",""grams"":20}]",20
+cream_light,Вершки 20 %,Light cream,вершки для кави,молочні,170857,"Cream, fluid, light (coffee cream or table cream)",sr_legacy_food,195,2.96,19.1,3.66,1008,"[{""label_uk"":""1 ст. л."",""grams"":15}]",15
+cream_heavy,Вершки 33 %,Heavy whipping cream,вершки для збивання,молочні,170859,"Cream, fluid, heavy whipping",sr_legacy_food,340,2.84,36.08,2.84,1008,"[{""label_uk"":""1 ст. л."",""grams"":15}]",15
+cream_10,Вершки 10 %,Half and half,вершки 10,молочні,171255,"Cream, fluid, half and half",sr_legacy_food,131,3.13,11.5,4.3,1008,"[{""label_uk"":""1 ст. л."",""grams"":15}]",15
+butter,Масло вершкове,Butter,масло 82,жири,173430,"Butter, without salt",sr_legacy_food,717,0.85,81.11,0.06,1008,"[{""label_uk"":""1 ч. л."",""grams"":5},{""label_uk"":""1 ст. л."",""grams"":14}]",5
+cheese_hard,Сир твердий,Gouda cheese,сир гауда|голландський сир|твердий сир,сири,171241,"Cheese, gouda",sr_legacy_food,356,24.94,27.44,2.22,1008,"[{""label_uk"":""1 скибка"",""grams"":20}]",20
+cheese_cheddar,Сир чеддер,Cheddar cheese,,сири,173414,"Cheese, cheddar (Includes foods for USDA's Food Distribution Program)",sr_legacy_food,403,22.87,33.31,3.37,1008,"[{""label_uk"":""1 скибка"",""grams"":20}]",20
+cheese_swiss,Сир швейцарський,Swiss cheese,ементаль,сири,171251,"Cheese, swiss",sr_legacy_food,393,26.96,30.99,1.44,1008,"[{""label_uk"":""1 скибка"",""grams"":20}]",20
+cheese_mozzarella,Моцарела,"Mozzarella, whole milk",,сири,170845,"Cheese, mozzarella, whole milk",sr_legacy_food,299,22.17,22.14,2.4,1008,"[{""label_uk"":""1 кулька"",""grams"":125}]",125
+cheese_mozzarella_light,Моцарела нежирна,"Mozzarella, part skim",,сири,170847,"Cheese, mozzarella, part skim milk",sr_legacy_food,254,24.26,15.92,2.77,1008,"[{""label_uk"":""1 скибка"",""grams"":20}]",20
+cheese_feta,Фета,Feta cheese,бринза|сир фета,сири,173420,"Cheese, feta",sr_legacy_food,265,14.21,21.49,3.88,1008,"[{""label_uk"":""1 шматок"",""grams"":30}]",30
+cheese_parmesan,Пармезан,Parmesan cheese,,сири,170848,"Cheese, parmesan, hard",sr_legacy_food,392,35.75,25,3.22,1008,"[{""label_uk"":""1 ст. л."",""grams"":5}]",5
+cheese_brie,Брі,Brie,,сири,172177,"Cheese, brie",sr_legacy_food,334,20.75,27.68,0.45,1008,"[{""label_uk"":""1 шматок"",""grams"":30}]",30
+cheese_camembert,Камамбер,Camembert,,сири,172178,"Cheese, camembert",sr_legacy_food,300,19.8,24.26,0.46,1008,"[{""label_uk"":""1 шматок"",""grams"":30}]",30
+cheese_cream,Сир вершковий,Cream cheese,філадельфія|крем-сир,сири,173418,"Cheese, cream",sr_legacy_food,350,6.15,34.44,5.52,1008,"[{""label_uk"":""1 ст. л."",""grams"":15}]",15
+cheese_ricotta,Рікота,Ricotta,,сири,170851,"Cheese, ricotta, whole milk",sr_legacy_food,150,7.54,10.18,7.27,1008,"[{""label_uk"":""1 ст. л."",""grams"":25}]",25
+cheese_processed,Сир плавлений,Processed cheese,плавлений сирок,сири,171290,"Cheese, pasteurized process, American, without added vitamin D",sr_legacy_food,371,18.13,31.79,3.7,1008,"[{""label_uk"":""1 скибка"",""grams"":20}]",20
+cheese_goat,Козячий сир,"Goat cheese, hard",,сири,172197,"Cheese, goat, hard type",sr_legacy_food,452,30.52,35.59,2.17,1008,"[{""label_uk"":""1 шматок"",""grams"":30}]",30
+condensed_milk,Згущене молоко,Sweetened condensed milk,згущенка,молочні,171275,"Milk, canned, condensed, sweetened",sr_legacy_food,321,7.91,8.7,54.4,1008,"[{""label_uk"":""1 ст. л."",""grams"":20}]",20
+milk_powder,Сухе молоко,Dry whole milk,,молочні,170876,"Milk, dry, whole, with added vitamin D",sr_legacy_food,496,26.32,26.71,38.42,1008,"[{""label_uk"":""1 ст. л."",""grams"":8}]",8
+ice_cream_vanilla,Морозиво пломбір,"Vanilla ice cream, rich",пломбір,солодощі,167573,"Ice creams, vanilla, rich",sr_legacy_food,249,3.5,16.2,22.29,1008,"[{""label_uk"":""1 ріжок"",""grams"":80},{""label_uk"":""1 кулька"",""grams"":60}]",80
+ice_cream_regular,Морозиво вершкове,Vanilla ice cream,морозиво,солодощі,167575,"Ice creams, vanilla",sr_legacy_food,207,3.5,11,23.6,1008,"[{""label_uk"":""1 кулька"",""grams"":60}]",60
+ice_cream_chocolate,Морозиво шоколадне,Chocolate ice cream,,солодощі,168809,"Ice creams, chocolate",sr_legacy_food,216,3.8,11,28.2,1008,"[{""label_uk"":""1 кулька"",""grams"":60}]",60
+milk_chocolate_drink,Молоко шоколадне,Chocolate milk,какао-напій,напої,170879,"Milk, chocolate, fluid, commercial, whole, with added vitamin A and vitamin D",sr_legacy_food,83,3.17,3.39,10.34,1008,"[{""label_uk"":""1 склянка"",""grams"":250}]",250
+egg,Яйце куряче,"Egg, whole, raw",яйце|яйця,яйця,171287,"Egg, whole, raw, fresh",sr_legacy_food,143,12.56,9.51,0.72,1008,"[{""label_uk"":""1 шт."",""grams"":55},{""label_uk"":""1 шт. велике"",""grams"":60}]",55
+egg_boiled,Яйце варене,"Egg, hard-boiled",яйце круте,яйця,173424,"Egg, whole, cooked, hard-boiled",sr_legacy_food,155,12.58,10.61,1.12,1008,"[{""label_uk"":""1 шт."",""grams"":50}]",50
+egg_fried,Яєчня,"Egg, fried",яйце смажене|глазунья,яйця,173423,"Egg, whole, cooked, fried",sr_legacy_food,196,13.61,14.84,0.83,1008,"[{""label_uk"":""1 яйце"",""grams"":46}]",46
+egg_scrambled,Омлет,"Egg, scrambled",скрембл|омлет з яєць,яйця,172187,"Egg, whole, cooked, scrambled",sr_legacy_food,149,9.99,10.98,1.61,1008,"[{""label_uk"":""1 порція"",""grams"":120}]",120
+egg_white,Яєчний білок,"Egg white, raw",білок,яйця,172183,"Egg, white, raw, fresh",sr_legacy_food,52,10.9,0.17,0.73,1008,"[{""label_uk"":""1 шт."",""grams"":33}]",33
+egg_yolk,Яєчний жовток,"Egg yolk, raw",жовток,яйця,172184,"Egg, yolk, raw, fresh",sr_legacy_food,322,15.86,26.54,3.59,1008,"[{""label_uk"":""1 шт."",""grams"":17}]",17
+chicken_breast_raw,Куряче філе сире,"Chicken breast, raw",курячі груди|філе курки,мʼясо,171077,"Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",sr_legacy_food,120,22.5,2.62,0,1008,"[{""label_uk"":""1 філе"",""grams"":200},{""label_uk"":""100 г"",""grams"":100}]",200
+chicken_breast_cooked,Куряче філе запечене,"Chicken breast, roasted",курячі груди варені|філе відварне,мʼясо,171477,"Chicken, broilers or fryers, breast, meat only, cooked, roasted",sr_legacy_food,165,31.02,3.57,0,1008,"[{""label_uk"":""1 порція"",""grams"":150}]",150
+chicken_breast_stewed,Куряче філе варене,"Chicken breast, stewed",філе куряче відварне,мʼясо,171478,"Chicken, broilers or fryers, breast, meat only, cooked, stewed",sr_legacy_food,151,28.98,3.03,0,1008,"[{""label_uk"":""1 порція"",""grams"":150}]",150
+chicken_thigh_raw,Куряче стегно без шкіри сире,"Chicken thigh, meat only, raw",стегенце,мʼясо,173627,"Chicken, broilers or fryers, dark meat, thigh, meat only, raw",sr_legacy_food,121,19.66,4.12,0,1008,"[{""label_uk"":""1 шт."",""grams"":120}]",120
+chicken_thigh_roasted,Куряче стегно запечене,"Chicken thigh, roasted",,мʼясо,172388,"Chicken, broilers or fryers, thigh, meat only, cooked, roasted",sr_legacy_food,179,24.76,8.15,0,1008,"[{""label_uk"":""1 шт."",""grams"":100}]",100
+chicken_drumstick_raw,Куряча гомілка сира,"Chicken drumstick, raw",гомілка|ніжка,мʼясо,172373,"Chicken, broilers or fryers, drumstick, meat and skin, raw",sr_legacy_food,161,18.08,9.2,0.11,1008,"[{""label_uk"":""1 шт."",""grams"":100}]",100
+chicken_drumstick_roasted,Куряча гомілка запечена,"Chicken drumstick, roasted",,мʼясо,173612,"Chicken, broilers or fryers, drumstick, meat and skin, cooked, roasted",sr_legacy_food,191,23.35,10.15,0,1008,"[{""label_uk"":""1 шт."",""grams"":75}]",75
+chicken_wing_raw,Курячі крильця сирі,"Chicken wing, raw",крило,мʼясо,172390,"Chicken, broilers or fryers, wing, meat and skin, raw",sr_legacy_food,191,17.52,12.85,0,1008,"[{""label_uk"":""1 шт."",""grams"":50}]",50
+chicken_wing_roasted,Курячі крильця запечені,"Chicken wing, roasted",,мʼясо,173630,"Chicken, broilers or fryers, wing, meat and skin, cooked, roasted",sr_legacy_food,254,23.79,16.87,0,1008,"[{""label_uk"":""1 шт."",""grams"":35}]",35
+chicken_whole_raw,Курка з шкірою сира,"Chicken, meat and skin, raw",курятина,мʼясо,171447,"Chicken, broilers or fryers, meat and skin, raw",sr_legacy_food,215,18.6,15.06,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+chicken_whole_roasted,Курка запечена з шкірою,"Chicken, meat and skin, roasted",курка гриль,мʼясо,171450,"Chicken, broilers or fryers, meat and skin, cooked, roasted",sr_legacy_food,239,27.3,13.6,0,1008,"[{""label_uk"":""1 порція"",""grams"":150}]",150
+chicken_mince,Фарш курячий,"Ground chicken, raw",курячий фарш,мʼясо,171116,"Chicken, ground, raw",sr_legacy_food,143,17.44,8.1,0.04,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+chicken_liver,Печінка куряча,"Chicken liver, raw",,субпродукти,171060,"Chicken, liver, all classes, raw",sr_legacy_food,119,16.92,4.83,0.73,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+chicken_liver_cooked,Печінка куряча тушкована,"Chicken liver, simmered",,субпродукти,171061,"Chicken, liver, all classes, cooked, simmered",sr_legacy_food,167,24.46,6.51,0.87,1008,"[{""label_uk"":""1 порція"",""grams"":120}]",120
+chicken_heart_cooked,Серця курячі варені,"Chicken heart, simmered",сердечка,субпродукти,171059,"Chicken, heart, all classes, cooked, simmered",sr_legacy_food,185,26.41,7.92,0.1,1008,"[{""label_uk"":""1 порція"",""grams"":120}]",120
+chicken_gizzard,Шлунки курячі,"Chicken gizzard, raw",пупки,субпродукти,171456,"Chicken, gizzard, all classes, raw",sr_legacy_food,94,17.66,2.06,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+turkey_raw,Індичка сира,"Turkey, meat only, raw",індиче мʼясо,мʼясо,171480,"Turkey, whole, meat only, raw",sr_legacy_food,115,22.64,1.93,0.14,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+turkey_roasted,Індичка запечена,"Turkey, roasted",,мʼясо,171481,"Turkey, whole, meat only, cooked, roasted",sr_legacy_food,159,29.06,3.84,0,1008,"[{""label_uk"":""1 порція"",""grams"":150}]",150
+turkey_breast_raw,Філе індички,"Turkey breast, raw",грудка індички,мʼясо,172876,"Turkey, breast, from whole bird, meat only, with added solution, raw",sr_legacy_food,102,21.54,1.66,0.14,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+turkey_mince,Фарш з індички,"Ground turkey, raw",,мʼясо,171505,"Turkey, Ground, raw",sr_legacy_food,148,19.66,7.66,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+duck_raw,Качка без шкіри сира,"Duck, meat only, raw",качатина,мʼясо,172410,"Duck, domesticated, meat only, raw",sr_legacy_food,135,18.28,5.95,0.94,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+duck_roasted,Качка запечена,"Duck, meat and skin, roasted",,мʼясо,172409,"Duck, domesticated, meat and skin, cooked, roasted",sr_legacy_food,337,18.99,28.35,0,1008,"[{""label_uk"":""1 порція"",""grams"":150}]",150
+goose_roasted,Гуска запечена,"Goose, roasted",,мʼясо,172414,"Goose, domesticated, meat only, cooked, roasted",sr_legacy_food,238,28.97,12.67,0,1008,"[{""label_uk"":""1 порція"",""grams"":150}]",150
+pork_loin_raw,Свинина корейка сира,"Pork loin, raw",корейка|свиняча корейка,мʼясо,167818,"Pork, fresh, loin, whole, separable lean and fat, raw",sr_legacy_food,198,19.74,12.58,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+pork_loin_roasted,Свинина запечена,"Pork loin, roasted",,мʼясо,167821,"Pork, fresh, loin, whole, separable lean and fat, cooked, roasted",sr_legacy_food,248,27.09,14.65,0,1008,"[{""label_uk"":""1 порція"",""grams"":150}]",150
+pork_tenderloin_raw,Свиняча вирізка,"Pork tenderloin, raw",вирізка,мʼясо,168312,"Pork, fresh, loin, tenderloin, separable lean and fat, raw",sr_legacy_food,120,20.65,3.53,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+pork_shoulder_raw,Свиняча лопатка,"Pork shoulder, raw",лопатка,мʼясо,167843,"Pork, fresh, shoulder, whole, separable lean and fat, raw",sr_legacy_food,236,17.18,17.99,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+pork_ham_raw,Свиняча шинка сира,"Pork leg (ham), raw",окіст,мʼясо,168222,"Pork, fresh, leg (ham), whole, separable lean and fat, raw",sr_legacy_food,245,17.43,18.87,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+pork_chop_raw,Свиняча відбивна сира,"Pork rib chop, raw",відбивна,мʼясо,167889,"Pork, fresh, loin, center rib (chops or roasts), boneless, separable lean and fat, raw",sr_legacy_food,211,19.9,14.01,0,1008,"[{""label_uk"":""1 шт."",""grams"":150}]",150
+pork_ribs_raw,Свинячі ребра,"Pork spareribs, raw",реберця,мʼясо,167853,"Pork, fresh, spareribs, separable lean and fat, raw",sr_legacy_food,277,15.47,23.4,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+pork_belly_raw,Свиняча грудинка,"Pork belly, raw",грудинка,мʼясо,167812,"Pork, fresh, belly, raw",sr_legacy_food,518,9.34,53.01,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+pork_mince,Фарш свинячий,"Ground pork, raw",свинячий фарш,мʼясо,167902,"Pork, fresh, ground, raw",sr_legacy_food,263,16.88,21.19,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+pork_liver,Печінка свиняча,"Pork liver, raw",,субпродукти,167862,"Pork, fresh, variety meats and by-products, liver, raw",sr_legacy_food,134,21.39,3.65,2.47,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+salo,Сало,"Pork backfat, raw",шпик,мʼясо,167811,"Pork, fresh, backfat, raw",sr_legacy_food,812,2.92,88.69,0,1008,"[{""label_uk"":""1 скибка"",""grams"":10},{""label_uk"":""1 шматок"",""grams"":30}]",10
+salo_salted,Сало солоне,"Salt pork, raw",сало засолене,мʼясо,168287,"Pork, cured, salt pork, raw",sr_legacy_food,748,5.05,80.5,0,1008,"[{""label_uk"":""1 скибка"",""grams"":10}]",10
+lard,Смалець,Lard,топлене сало,жири,171401,Lard,sr_legacy_food,902,0,100,0,1008,"[{""label_uk"":""1 ч. л."",""grams"":5},{""label_uk"":""1 ст. л."",""grams"":13}]",5
+beef_lean_raw,Яловичина пісна,"Beef top round, raw",яловичина|телятина пісна,мʼясо,171743,"Beef, round, top round steak, boneless, separable lean and fat, trimmed to 0"" fat, all grades, raw",sr_legacy_food,124,23.49,3.34,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+beef_raw,Яловичина,"Beef, trimmed cuts, raw",,мʼясо,169483,"Beef, composite of trimmed retail cuts, separable lean and fat, trimmed to 1/8"" fat, all grades, raw",sr_legacy_food,215,20.01,14.42,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+beef_cooked,Яловичина варена,"Beef, cooked",яловичина відварна,мʼясо,169484,"Beef, composite of trimmed retail cuts, separable lean and fat, trimmed to 1/8"" fat, all grades, cooked",sr_legacy_food,259,26.11,16.59,0,1008,"[{""label_uk"":""1 порція"",""grams"":150}]",150
+beef_stew,Яловичина тушкована,"Beef chuck, braised",,мʼясо,170213,"Beef, chuck, arm pot roast, separable lean and fat, trimmed to 0"" fat, all grades, cooked, braised",sr_legacy_food,297,28.94,19.17,0,1008,"[{""label_uk"":""1 порція"",""grams"":150}]",150
+beef_tenderloin_raw,Яловича вирізка,"Beef tenderloin, raw",вирізка яловича,мʼясо,171812,"Beef, tenderloin, steak, separable lean only, trimmed to 1/8"" fat, all grades, raw",sr_legacy_food,153,22.12,6.52,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+beef_brisket_raw,Яловича грудинка,"Beef brisket, raw",,мʼясо,168714,"Beef, brisket, flat half, boneless, separable lean and fat, trimmed to 0"" fat, all grades, raw",sr_legacy_food,165,20.32,9.29,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+beef_steak_raw,Стейк яловичий,"Beef top loin steak, raw",стейк,мʼясо,169538,"Beef, short loin, top loin, steak, separable lean and fat, trimmed to 1/8"" fat, all grades, raw",sr_legacy_food,228,20.61,15.49,0,1008,"[{""label_uk"":""1 стейк"",""grams"":250}]",250
+beef_mince_raw,Фарш яловичий,"Ground beef 85%, raw",яловичий фарш,мʼясо,171796,"Beef, ground, 85% lean meat / 15% fat, raw (Includes foods for USDA's Food Distribution Program)",sr_legacy_food,215,18.59,15,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+beef_mince_lean_raw,Фарш яловичий пісний,"Ground beef 95%, raw",,мʼясо,171790,"Beef, ground, 95% lean meat / 5% fat, raw",sr_legacy_food,137,21.41,5,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+beef_mince_cooked,Фарш яловичий смажений,"Ground beef 85%, pan-browned",,мʼясо,174034,"Beef, ground, 85% lean meat / 15% fat, crumbles, cooked, pan-browned",sr_legacy_food,256,27.73,15.3,0,1008,"[{""label_uk"":""1 порція"",""grams"":100}]",100
+beef_liver_cooked,Печінка яловича смажена,"Beef liver, pan-fried",,субпродукти,168627,"Beef, variety meats and by-products, liver, cooked, pan-fried",sr_legacy_food,175,26.52,4.68,5.16,1008,"[{""label_uk"":""1 порція"",""grams"":120}]",120
+beef_tongue_cooked,Язик яловичий варений,"Beef tongue, simmered",,субпродукти,170598,"Beef, variety meats and by-products, tongue, cooked, simmered",sr_legacy_food,284,19.29,22.3,0,1008,"[{""label_uk"":""1 порція"",""grams"":100}]",100
+beef_heart,Серце яловиче,"Beef heart, raw",,субпродукти,168625,"Beef, variety meats and by-products, heart, raw",sr_legacy_food,112,17.72,3.94,0.14,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+veal_raw,Телятина,"Veal leg cutlet, raw",,мʼясо,172643,"Veal, leg, top round, cap off, cutlet, boneless, raw",sr_legacy_food,107,22.07,2.07,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+lamb_mince,Баранина фарш,"Ground lamb, raw",баранина,мʼясо,174370,"Lamb, ground, raw",sr_legacy_food,282,16.56,23.41,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+ham_cooked,Шинка варена,"Cured ham, boneless",шинка|балик,ковбаси,168295,"Pork, cured, ham, boneless, extra lean and regular, unheated",sr_legacy_food,162,18.26,8.39,2.28,1008,"[{""label_uk"":""1 скибка"",""grams"":20}]",20
+bacon,Бекон,"Bacon, raw",,ковбаси,168277,"Pork, cured, bacon, unprepared",sr_legacy_food,393,13.66,37.13,0,1008,"[{""label_uk"":""1 скибка"",""grams"":15}]",15
+bacon_fried,Бекон смажений,"Bacon, pan-fried",,ковбаси,168322,"Pork, cured, bacon, pre-sliced, cooked, pan-fried",sr_legacy_food,468,33.92,35.09,1.7,1008,"[{""label_uk"":""1 скибка"",""grams"":8}]",8
+sausage_boiled,Ковбаса варена,"Bologna, beef and pork",лікарська ковбаса|докторська,ковбаси,172013,"Bologna, beef and pork",sr_legacy_food,308,15.2,24.59,5.49,1008,"[{""label_uk"":""1 скибка"",""grams"":20}]",20
+sausage_smoked,Ковбаса напівкопчена,"Polish sausage, smoked",краківська|ковбаса копчена,ковбаси,172954,"Sausage, Polish, pork and beef, smoked",sr_legacy_food,301,12.07,26.56,1.98,1008,"[{""label_uk"":""1 скибка"",""grams"":15}]",15
+salami,Салямі,"Salami, beef and pork",сервелат,ковбаси,172936,"Salami, cooked, beef and pork",sr_legacy_food,336,21.85,25.9,2.4,1008,"[{""label_uk"":""1 скибка"",""grams"":10}]",10
+frankfurters,Сосиски,"Frankfurter, meat",сардельки,ковбаси,171633,"Frankfurter, meat and poultry, cooked, boiled",sr_legacy_food,298,10.31,26.28,4.96,1008,"[{""label_uk"":""1 шт."",""grams"":50}]",50
+sausage_raw,Ковбаски для смаження,"Italian pork sausage, raw",купати,ковбаси,171631,"Sausage, Italian, pork, mild, raw",sr_legacy_food,290,13.9,24.26,2.97,1008,"[{""label_uk"":""1 шт."",""grams"":100}]",100
+liver_pate,Паштет печінковий,Liver pate,паштет,ковбаси,172930,"Pate, liver, not specified, canned",sr_legacy_food,319,14.2,28,1.5,1008,"[{""label_uk"":""1 ст. л."",""grams"":15}]",15
+chicken_pate,Паштет курячий,Chicken liver pate,,ковбаси,172928,"Pate, chicken liver, canned",sr_legacy_food,201,13.45,13.1,6.55,1008,"[{""label_uk"":""1 ст. л."",""grams"":15}]",15
+canned_meat,Мʼясні консерви,"Luncheon meat, canned",тушонка|ковбасний фарш,ковбаси,172951,"Luncheon meat, pork with ham, minced, canned, includes Spam (Hormel)",sr_legacy_food,315,13.4,26.6,4.6,1008,"[{""label_uk"":""1 банка"",""grams"":340}]",340
+salmon_raw,Лосось,"Atlantic salmon, farmed, raw",семга|сьомга,риба,175167,"Fish, salmon, Atlantic, farmed, raw",sr_legacy_food,208,20.42,13.42,0,1008,"[{""label_uk"":""1 стейк"",""grams"":150}]",150
+salmon_cooked,Лосось запечений,"Atlantic salmon, cooked",,риба,175168,"Fish, salmon, Atlantic, farmed, cooked, dry heat",sr_legacy_food,206,22.1,12.35,0,1008,"[{""label_uk"":""1 стейк"",""grams"":130}]",130
+salmon_smoked,Лосось слабосолений,Smoked salmon (lox),сьомга солона|форель слабосолена,риба,171985,"Fish, salmon, chinook, smoked, (lox), regular",sr_legacy_food,117,18.28,4.32,0,1008,"[{""label_uk"":""1 скибка"",""grams"":15}]",15
+salmon_pink_raw,Горбуша,"Pink salmon, raw",,риба,175138,"Fish, salmon, pink, raw",sr_legacy_food,127,20.5,4.4,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+salmon_canned,Горбуша консервована,"Pink salmon, canned",консерви лосось,риба,175175,"Fish, salmon, pink, canned, drained solids",sr_legacy_food,138,23.1,5.02,0,1008,"[{""label_uk"":""1 банка"",""grams"":180}]",180
+trout_raw,Форель,"Rainbow trout, raw",,риба,173717,"Fish, trout, rainbow, farmed, raw",sr_legacy_food,141,19.94,6.18,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+cod_raw,Тріска,"Atlantic cod, raw",,риба,171955,"Fish, cod, Atlantic, raw",sr_legacy_food,82,17.81,0.67,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+cod_cooked,Тріска запечена,"Atlantic cod, cooked",,риба,171956,"Fish, cod, Atlantic, cooked, dry heat",sr_legacy_food,105,22.83,0.86,0,1008,"[{""label_uk"":""1 порція"",""grams"":150}]",150
+pollock_raw,Минтай,"Alaska pollock, raw",,риба,173725,"Fish, pollock, Alaska, raw",sr_legacy_food,76,17.17,0.82,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+pollock_cooked,Минтай запечений,"Alaska pollock, cooked",,риба,173681,"Fish, pollock, Alaska, cooked, dry heat (may contain additives to retain moisture)",sr_legacy_food,111,23.48,1.18,0,1008,"[{""label_uk"":""1 порція"",""grams"":150}]",150
+hake_raw,Хек,"Whiting, raw",мерлуза,риба,173713,"Fish, whiting, mixed species, raw",sr_legacy_food,90,18.31,1.31,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+haddock_raw,Пікша,"Haddock, raw",,риба,171964,"Fish, haddock, raw",sr_legacy_food,74,16.32,0.45,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+herring_raw,Оселедець свіжий,"Atlantic herring, raw",,риба,175116,"Fish, herring, Atlantic, raw",sr_legacy_food,158,17.96,9.04,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+herring_salted,Оселедець солоний,Pickled herring,оселедець|селедка,риба,175118,"Fish, herring, Atlantic, pickled",sr_legacy_food,262,14.19,18,9.64,1008,"[{""label_uk"":""1 шматок"",""grams"":30}]",30
+herring_smoked,Оселедець копчений,Kippered herring,,риба,173668,"Fish, herring, Atlantic, kippered",sr_legacy_food,217,24.58,12.37,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+mackerel_raw,Скумбрія,"Atlantic mackerel, raw",макрель,риба,175119,"Fish, mackerel, Atlantic, raw",sr_legacy_food,205,18.6,13.89,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+mackerel_salted,Скумбрія солона,Salted mackerel,скумбрія копчена,риба,168149,"Fish, mackerel, salted",sr_legacy_food,305,18.5,25.1,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+carp_raw,Короп,"Carp, raw",сазан,риба,171952,"Fish, carp, raw",sr_legacy_food,127,17.83,5.6,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+carp_cooked,Короп смажений,"Carp, cooked",,риба,174185,"Fish, carp, cooked, dry heat",sr_legacy_food,162,22.86,7.17,0,1008,"[{""label_uk"":""1 порція"",""grams"":150}]",150
+pike_raw,Щука,"Northern pike, raw",,риба,173680,"Fish, pike, northern, raw",sr_legacy_food,88,19.26,0.69,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+perch_raw,Окунь,"Perch, raw",судак,риба,173678,"Fish, perch, mixed species, raw",sr_legacy_food,91,19.39,0.92,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+sea_bass_raw,Сібас,"Sea bass, raw",,риба,175142,"Fish, sea bass, mixed species, raw",sr_legacy_food,97,18.43,2,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+tilapia_raw,Тилапія,"Tilapia, raw",,риба,175176,"Fish, tilapia, raw",sr_legacy_food,96,20.08,1.7,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+flounder_raw,Камбала,"Flounder, raw",,риба,174196,"Fish, flatfish (flounder and sole species), raw",sr_legacy_food,70,12.41,1.93,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+halibut_raw,Палтус,"Halibut, raw",,риба,174200,"Fish, halibut, Atlantic and Pacific, raw",sr_legacy_food,91,18.56,1.33,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+catfish_raw,Сом,"Catfish, farmed, raw",,риба,175165,"Fish, catfish, channel, farmed, raw",sr_legacy_food,119,15.23,5.94,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+tuna_raw,Тунець свіжий,"Yellowfin tuna, raw",,риба,175159,"Fish, tuna, fresh, yellowfin, raw",sr_legacy_food,109,24.4,0.49,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+tuna_canned_water,Тунець консервований у власному соку,"Light tuna, canned in water",тунець консерва,риба,173709,"Fish, tuna, light, canned in water, drained solids (Includes foods for USDA's Food Distribution Program)",sr_legacy_food,86,19.44,0.96,0,1008,"[{""label_uk"":""1 банка"",""grams"":120}]",120
+tuna_canned_oil,Тунець консервований в олії,"Light tuna, canned in oil",,риба,173708,"Fish, tuna, light, canned in oil, drained solids",sr_legacy_food,198,29.13,8.21,0,1008,"[{""label_uk"":""1 банка"",""grams"":120}]",120
+sardines_oil,Сардини в олії,Sardines canned in oil,шпроти|сардина,риба,175139,"Fish, sardine, Atlantic, canned in oil, drained solids with bone",sr_legacy_food,208,24.62,11.45,0,1008,"[{""label_uk"":""1 банка"",""grams"":100}]",100
+sardines_tomato,Сардини в томаті,Sardines in tomato sauce,,риба,175140,"Fish, sardine, Pacific, canned in tomato sauce, drained solids with bone",sr_legacy_food,185,20.86,10.45,0.54,1008,"[{""label_uk"":""1 банка"",""grams"":150}]",150
+anchovy_oil,Анчоуси в олії,Anchovies in oil,кілька,риба,174183,"Fish, anchovy, european, canned in oil, drained solids",sr_legacy_food,210,28.89,9.71,0,1008,"[{""label_uk"":""1 шт."",""grams"":4}]",4
+caviar_red,Ікра червона,Caviar,ікра,риба,174188,"Fish, caviar, black and red, granular",sr_legacy_food,264,24.6,17.9,4,1008,"[{""label_uk"":""1 ч. л."",""grams"":10},{""label_uk"":""1 ст. л."",""grams"":16}]",10
+shrimp_raw,Креветки сирі,"Shrimp, raw",,морепродукти,174210,"Crustaceans, shrimp, mixed species, raw (may contain additives to retain moisture)",sr_legacy_food,71,13.61,1.01,0.91,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+shrimp_cooked,Креветки варені,"Shrimp, cooked",,морепродукти,171971,"Crustaceans, shrimp, mixed species, cooked, moist heat (may contain additives to retain moisture)",sr_legacy_food,119,22.78,1.7,1.52,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+squid_raw,Кальмар,"Squid, raw",,морепродукти,174223,"Mollusks, squid, mixed species, raw",sr_legacy_food,92,15.58,1.38,3.08,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+mussels_cooked,Мідії варені,"Mussels, cooked",,морепродукти,174217,"Mollusks, mussel, blue, cooked, moist heat",sr_legacy_food,172,23.8,4.48,7.39,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+crab_canned,Краб консервований,"Crab, canned",,морепродукти,171966,"Crustaceans, crab, blue, canned",sr_legacy_food,83,17.88,0.74,0,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+fish_sticks,Рибні палички,Fish sticks,,риба,174195,"Fish, fish sticks, frozen, prepared",sr_legacy_food,277,11.01,16.23,21.66,1008,"[{""label_uk"":""1 шт."",""grams"":28}]",28
+crab_sticks,Крабові палички,Surimi,сурімі,морепродукти,173702,"Fish, surimi",sr_legacy_food,99,15.18,0.9,6.85,1008,"[{""label_uk"":""1 шт."",""grams"":17}]",17
+potato_raw,Картопля сира,"Potatoes, raw",картопля|бульба,овочі,170026,"Potatoes, flesh and skin, raw",sr_legacy_food,77,2.05,0.09,17.49,1008,"[{""label_uk"":""1 шт."",""grams"":150}]",150
+potato_boiled,Картопля варена,"Potatoes, boiled",картопля відварна,овочі,170440,"Potatoes, boiled, cooked without skin, flesh, without salt",sr_legacy_food,86,1.71,0.1,20.01,1008,"[{""label_uk"":""1 шт."",""grams"":130},{""label_uk"":""1 порція"",""grams"":200}]",130
+potato_baked,Картопля запечена,"Potatoes, baked",печена картопля,овочі,170093,"Potatoes, baked, flesh and skin, without salt",sr_legacy_food,93,2.5,0.13,21.15,1008,"[{""label_uk"":""1 шт."",""grams"":150}]",150
+potato_mashed,Картопляне пюре,Mashed potatoes with milk and butter,пюре,гарніри,168555,"Potatoes, mashed, home-prepared, whole milk and butter added",sr_legacy_food,113,1.86,4.22,16.81,1008,"[{""label_uk"":""1 порція"",""grams"":200}]",200
+sweet_potato,Батат,"Sweet potato, raw",солодка картопля,овочі,168482,"Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)",sr_legacy_food,86,1.57,0.05,20.12,1008,"[{""label_uk"":""1 шт."",""grams"":200}]",200
+carrot,Морква,"Carrots, raw",,овочі,170393,"Carrots, raw",sr_legacy_food,41,0.93,0.24,9.58,1008,"[{""label_uk"":""1 шт."",""grams"":80}]",80
+carrot_boiled,Морква варена,"Carrots, boiled",,овочі,170394,"Carrots, cooked, boiled, drained, without salt",sr_legacy_food,35,0.76,0.18,8.22,1008,"[{""label_uk"":""1 шт."",""grams"":70}]",70
+beet,Буряк,"Beets, raw",буряк червоний,овочі,169145,"Beets, raw",sr_legacy_food,43,1.61,0.17,9.56,1008,"[{""label_uk"":""1 шт."",""grams"":200}]",200
+beet_boiled,Буряк варений,"Beets, boiled",,овочі,169146,"Beets, cooked, boiled, drained",sr_legacy_food,44,1.68,0.18,9.96,1008,"[{""label_uk"":""1 шт."",""grams"":180}]",180
+cabbage,Капуста білокачанна,"Cabbage, raw",капуста,овочі,169975,"Cabbage, raw",sr_legacy_food,25,1.28,0.1,5.8,1008,"[{""label_uk"":""1 порція"",""grams"":100}]",100
+cabbage_boiled,Капуста тушкована,"Cabbage, boiled",,овочі,169976,"Cabbage, cooked, boiled, drained, without salt",sr_legacy_food,23,1.27,0.06,5.51,1008,"[{""label_uk"":""1 порція"",""grams"":150}]",150
+cabbage_napa,Пекінська капуста,"Napa cabbage, cooked",,овочі,168572,"Cabbage, napa, cooked",sr_legacy_food,12,1.1,0.17,2.23,1008,"[{""label_uk"":""1 порція"",""grams"":100}]",100
+sauerkraut,Квашена капуста,Sauerkraut,капуста квашена,овочі,169279,"Sauerkraut, canned, solids and liquids",sr_legacy_food,19,0.91,0.14,4.28,1008,"[{""label_uk"":""1 порція"",""grams"":100}]",100
+cauliflower,Цвітна капуста,"Cauliflower, raw",,овочі,169986,"Cauliflower, raw",sr_legacy_food,25,1.92,0.28,4.97,1008,"[{""label_uk"":""1 порція"",""grams"":100}]",100
+cauliflower_boiled,Цвітна капуста варена,"Cauliflower, boiled",,овочі,170397,"Cauliflower, cooked, boiled, drained, without salt",sr_legacy_food,23,1.84,0.45,4.11,1008,"[{""label_uk"":""1 порція"",""grams"":150}]",150
+broccoli,Броколі,"Broccoli, raw",,овочі,170379,"Broccoli, raw",sr_legacy_food,34,2.82,0.37,6.64,1008,"[{""label_uk"":""1 порція"",""grams"":100}]",100
+broccoli_boiled,Броколі варена,"Broccoli, boiled",,овочі,169967,"Broccoli, cooked, boiled, drained, without salt",sr_legacy_food,35,2.38,0.41,7.18,1008,"[{""label_uk"":""1 порція"",""grams"":150}]",150
+brussels_sprouts,Брюссельська капуста,"Brussels sprouts, raw",,овочі,170383,"Brussels sprouts, raw",sr_legacy_food,43,3.38,0.3,8.95,1008,"[{""label_uk"":""1 порція"",""grams"":100}]",100
+kohlrabi,Кольрабі,"Kohlrabi, raw",,овочі,168424,"Kohlrabi, raw",sr_legacy_food,27,1.7,0.1,6.2,1008,"[{""label_uk"":""1 шт."",""grams"":150}]",150
+onion,Цибуля ріпчаста,"Onions, raw",цибуля,овочі,170000,"Onions, raw",sr_legacy_food,40,1.1,0.1,9.34,1008,"[{""label_uk"":""1 шт."",""grams"":100}]",100
+onion_green,Зелена цибуля,"Spring onions, raw",цибуля зелена|пір'я цибулі,зелень,170005,"Onions, spring or scallions (includes tops and bulb), raw",sr_legacy_food,32,1.83,0.19,7.34,1008,"[{""label_uk"":""1 пучок"",""grams"":50}]",50
+leek,Цибуля-порей,"Leeks, raw",порей,овочі,169246,"Leeks, (bulb and lower leaf-portion), raw",sr_legacy_food,61,1.5,0.3,14.15,1008,"[{""label_uk"":""1 шт."",""grams"":90}]",90
+garlic,Часник,"Garlic, raw",,овочі,169230,"Garlic, raw",sr_legacy_food,149,6.36,0.5,33.06,1008,"[{""label_uk"":""1 зубчик"",""grams"":5}]",5
+tomato,Помідор,"Tomatoes, raw",томат|помідори,овочі,170457,"Tomatoes, red, ripe, raw, year round average",sr_legacy_food,18,0.88,0.2,3.89,1008,"[{""label_uk"":""1 шт."",""grams"":120}]",120
+tomato_cherry,Помідори чері,Cherry tomatoes,чері,овочі,170457,"Tomatoes, red, ripe, raw, year round average",sr_legacy_food,18,0.88,0.2,3.89,1008,"[{""label_uk"":""1 шт."",""grams"":15}]",15
+tomato_canned,Томати консервовані,Canned tomatoes,помідори в соку,овочі,170051,"Tomatoes, red, ripe, canned, packed in tomato juice",sr_legacy_food,16,0.79,0.25,3.47,1008,"[{""label_uk"":""1 банка"",""grams"":400}]",400
+tomato_paste,Томатна паста,Tomato paste,,соуси,170459,"Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",sr_legacy_food,82,4.32,0.47,18.91,1008,"[{""label_uk"":""1 ст. л."",""grams"":16}]",16
+tomato_sauce,Томатний соус,"Tomato sauce, canned",,соуси,170054,"Tomato products, canned, sauce",sr_legacy_food,24,1.2,0.3,5.31,1008,"[{""label_uk"":""1 ст. л."",""grams"":15}]",15
+ketchup,Кетчуп,Ketchup,,соуси,168556,Catsup,sr_legacy_food,101,1.04,0.1,27.4,1008,"[{""label_uk"":""1 ст. л."",""grams"":17}]",17
+sun_dried_tomatoes,Вʼялені томати в олії,Sun-dried tomatoes in oil,,овочі,169384,"Tomatoes, sun-dried, packed in oil, drained",sr_legacy_food,213,5.06,14.08,23.33,1008,"[{""label_uk"":""1 шт."",""grams"":5}]",5
+cucumber,Огірок,"Cucumber, with peel",огірки,овочі,168409,"Cucumber, with peel, raw",sr_legacy_food,15,0.65,0.11,3.63,1008,"[{""label_uk"":""1 шт."",""grams"":120}]",120
+pickles,Огірки мариновані,Dill pickles,огірки солоні|корнішони,овочі,168558,"Pickles, cucumber, dill or kosher dill",sr_legacy_food,12,0.5,0.3,2.41,1008,"[{""label_uk"":""1 шт."",""grams"":40}]",40
+pepper_red,Перець солодкий червоний,Red bell pepper,болгарський перець,овочі,170108,"Peppers, sweet, red, raw",sr_legacy_food,26,0.99,0.3,6.03,1008,"[{""label_uk"":""1 шт."",""grams"":150}]",150
+pepper_green,Перець солодкий зелений,Green bell pepper,,овочі,170427,"Peppers, sweet, green, raw",sr_legacy_food,20,0.86,0.17,4.64,1008,"[{""label_uk"":""1 шт."",""grams"":120}]",120
+pepper_yellow,Перець солодкий жовтий,Yellow bell pepper,,овочі,169383,"Peppers, sweet, yellow, raw",sr_legacy_food,27,1,0.21,6.32,1008,"[{""label_uk"":""1 шт."",""grams"":150}]",150
+chili,Перець чилі,"Hot chili pepper, red",гострий перець,овочі,170106,"Peppers, hot chili, red, raw",sr_legacy_food,40,1.87,0.44,8.81,1008,"[{""label_uk"":""1 шт."",""grams"":15}]",15
+zucchini,Кабачок,"Zucchini, raw",цукіні,овочі,169291,"Squash, summer, zucchini, includes skin, raw",sr_legacy_food,17,1.21,0.32,3.11,1008,"[{""label_uk"":""1 шт."",""grams"":200}]",200
+zucchini_cooked,Кабачок тушкований,"Zucchini, cooked",,овочі,169292,"Squash, summer, zucchini, includes skin, cooked, boiled, drained, without salt",sr_legacy_food,15,1.14,0.36,2.69,1008,"[{""label_uk"":""1 порція"",""grams"":150}]",150
+pumpkin,Гарбуз,"Pumpkin, raw",,овочі,168448,"Pumpkin, raw",sr_legacy_food,26,1,0.1,6.5,1008,"[{""label_uk"":""1 порція"",""grams"":150}]",150
+butternut,Гарбуз мускатний,"Butternut squash, raw",,овочі,169295,"Squash, winter, butternut, raw",sr_legacy_food,45,1,0.1,11.69,1008,"[{""label_uk"":""1 порція"",""grams"":150}]",150
+eggplant,Баклажан,"Eggplant, raw",синенькі,овочі,169228,"Eggplant, raw",sr_legacy_food,25,0.98,0.18,5.88,1008,"[{""label_uk"":""1 шт."",""grams"":250}]",250
+eggplant_cooked,Баклажан тушкований,"Eggplant, cooked",,овочі,169229,"Eggplant, cooked, boiled, drained, without salt",sr_legacy_food,35,0.83,0.23,8.73,1008,"[{""label_uk"":""1 порція"",""grams"":150}]",150
+spinach,Шпинат,"Spinach, raw",,зелень,168462,"Spinach, raw",sr_legacy_food,23,2.86,0.39,3.63,1008,"[{""label_uk"":""1 жменя"",""grams"":30}]",30
+lettuce,Салат листовий,Green leaf lettuce,салат,зелень,169249,"Lettuce, green leaf, raw",sr_legacy_food,15,1.36,0.15,2.87,1008,"[{""label_uk"":""1 порція"",""grams"":50}]",50
+romaine,Салат ромен,Romaine lettuce,ромен,зелень,169247,"Lettuce, cos or romaine, raw",sr_legacy_food,17,1.23,0.3,3.29,1008,"[{""label_uk"":""1 порція"",""grams"":50}]",50
+iceberg,Салат айсберг,Iceberg lettuce,айсберг,зелень,169248,"Lettuce, iceberg (includes crisphead types), raw",sr_legacy_food,14,0.9,0.14,2.97,1008,"[{""label_uk"":""1 порція"",""grams"":50}]",50
+arugula,Руккола,"Arugula, raw",рукола,зелень,169387,"Arugula, raw",sr_legacy_food,25,2.58,0.66,3.65,1008,"[{""label_uk"":""1 жменя"",""grams"":20}]",20
+parsley,Петрушка,"Parsley, fresh",,зелень,170416,"Parsley, fresh",sr_legacy_food,36,2.97,0.79,6.33,1008,"[{""label_uk"":""1 пучок"",""grams"":30}]",30
+dill,Кріп,"Dill, fresh",укроп,зелень,172233,"Dill weed, fresh",sr_legacy_food,43,3.46,1.12,7.02,1008,"[{""label_uk"":""1 пучок"",""grams"":30}]",30
+cilantro,Кінза,"Cilantro, raw",коріандр,зелень,169997,"Coriander (cilantro) leaves, raw",sr_legacy_food,23,2.13,0.52,3.67,1008,"[{""label_uk"":""1 пучок"",""grams"":30}]",30
+basil,Базилік,"Basil, fresh",,зелень,172232,"Basil, fresh",sr_legacy_food,23,3.15,0.64,2.65,1008,"[{""label_uk"":""1 гілочка"",""grams"":5}]",5
+radish,Редиска,"Radishes, raw",редис,овочі,169276,"Radishes, raw",sr_legacy_food,16,0.68,0.1,3.4,1008,"[{""label_uk"":""1 шт."",""grams"":15}]",15
+celery,Селера,"Celery, raw",селера стеблова,овочі,169988,"Celery, raw",sr_legacy_food,14,0.69,0.17,2.97,1008,"[{""label_uk"":""1 стебло"",""grams"":40}]",40
+turnip,Ріпа,"Turnips, raw",,овочі,170465,"Turnips, raw",sr_legacy_food,28,0.9,0.1,6.43,1008,"[{""label_uk"":""1 шт."",""grams"":120}]",120
+parsnip,Пастернак,"Parsnips, raw",,овочі,170417,"Parsnips, raw",sr_legacy_food,75,1.2,0.3,17.99,1008,"[{""label_uk"":""1 шт."",""grams"":100}]",100
+ginger,Імбир,"Ginger root, raw",,овочі,169231,"Ginger root, raw",sr_legacy_food,80,1.82,0.75,17.77,1008,"[{""label_uk"":""1 ч. л."",""grams"":2}]",2
+asparagus,Спаржа,"Asparagus, raw",,овочі,168389,"Asparagus, raw",sr_legacy_food,20,2.2,0.12,3.88,1008,"[{""label_uk"":""1 пучок"",""grams"":150}]",150
+corn_raw,Кукурудза свіжа,"Sweet corn, raw",кукурудза в качанах,овочі,169998,"Corn, sweet, yellow, raw",sr_legacy_food,86,3.27,1.35,18.7,1008,"[{""label_uk"":""1 качан"",""grams"":150}]",150
+corn_canned,Кукурудза консервована,"Sweet corn, canned",,овочі,169214,"Corn, sweet, yellow, canned, whole kernel, drained solids",sr_legacy_food,67,2.29,1.22,14.34,1008,"[{""label_uk"":""1 ст. л."",""grams"":20},{""label_uk"":""1 банка"",""grams"":250}]",20
+peas_green,Горошок зелений,"Green peas, raw",,овочі,170419,"Peas, green, raw",sr_legacy_food,81,5.42,0.4,14.45,1008,"[{""label_uk"":""1 ст. л."",""grams"":15}]",15
+peas_green_cooked,Горошок зелений варений,"Green peas, frozen, cooked",горошок заморожений,овочі,170017,"Peas, green, frozen, cooked, boiled, drained, without salt",sr_legacy_food,78,5.15,0.27,14.26,1008,"[{""label_uk"":""1 порція"",""grams"":100}]",100
+green_beans,Стручкова квасоля,"Green beans, raw",,овочі,169961,"Beans, snap, green, raw",sr_legacy_food,31,1.83,0.22,6.97,1008,"[{""label_uk"":""1 порція"",""grams"":100}]",100
+green_beans_cooked,Стручкова квасоля варена,"Green beans, frozen, cooked",,овочі,169963,"Beans, snap, green, frozen, cooked, boiled, drained without salt",sr_legacy_food,28,1.49,0.17,6.45,1008,"[{""label_uk"":""1 порція"",""grams"":150}]",150
+mixed_vegetables,Овочева суміш заморожена,"Mixed vegetables, frozen, cooked",мексиканська суміш,овочі,170142,"Vegetables, mixed, frozen, cooked, boiled, drained, with salt",sr_legacy_food,60,2.86,0.15,13.09,1008,"[{""label_uk"":""1 порція"",""grams"":150}]",150
+mushrooms_white,Печериці,"White mushrooms, raw",шампіньйони,гриби,169251,"Mushrooms, white, raw",sr_legacy_food,22,3.09,0.34,3.26,1008,"[{""label_uk"":""1 шт."",""grams"":20}]",20
+mushrooms_fried,Печериці смажені,"White mushrooms, stir-fried",гриби смажені,гриби,169253,"Mushrooms, white, stir-fried",sr_legacy_food,26,3.58,0.33,4.04,1008,"[{""label_uk"":""1 порція"",""grams"":100}]",100
+mushrooms_oyster,Гливи,"Oyster mushrooms, raw",,гриби,168580,"Mushrooms, oyster, raw",sr_legacy_food,33,3.31,0.41,6.09,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+mushrooms_shiitake,Шиітаке,"Shiitake, raw",,гриби,169242,"Mushrooms, shiitake, raw",sr_legacy_food,34,2.24,0.49,6.79,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+mushrooms_chanterelle,Лисички,"Chanterelle, raw",,гриби,168422,"Mushrooms, Chanterelle, raw",sr_legacy_food,32,1.49,0.53,6.86,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+mushrooms_crimini,Печериці королівські,Crimini mushrooms,,гриби,168434,"Mushrooms, brown, italian, or crimini, raw",sr_legacy_food,22,2.5,0.1,4.3,1008,"[{""label_uk"":""1 шт."",""grams"":25}]",25
+avocado,Авокадо,Avocado,,овочі,171705,"Avocados, raw, all commercial varieties",sr_legacy_food,160,2,14.66,8.53,1008,"[{""label_uk"":""1 шт."",""grams"":150}]",150
+olives_black,Маслини,"Black olives, canned",,овочі,169094,"Olives, ripe, canned (small-extra large)",sr_legacy_food,116,0.84,10.9,6.04,1008,"[{""label_uk"":""1 шт."",""grams"":4}]",4
+olives_green,Оливки,Green olives,,овочі,169096,"Olives, pickled, canned or bottled, green",sr_legacy_food,145,1.03,15.32,3.84,1008,"[{""label_uk"":""1 шт."",""grams"":4}]",4
+tofu,Тофу,"Tofu, firm",,бобові,172475,"Tofu, raw, firm, prepared with calcium sulfate",sr_legacy_food,144,17.27,8.72,2.78,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+edamame,Едамаме,"Edamame, prepared",,бобові,168411,"Edamame, frozen, prepared",sr_legacy_food,121,11.91,5.2,8.91,1008,"[{""label_uk"":""1 порція"",""grams"":100}]",100
+seaweed,Морська капуста,"Kelp, raw",ламінарія,овочі,168457,"Seaweed, kelp, raw",sr_legacy_food,43,1.68,0.56,9.57,1008,"[{""label_uk"":""1 порція"",""grams"":100}]",100
+apple,Яблуко,"Apple, with skin",яблука,фрукти,171688,"Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",sr_legacy_food,52,0.26,0.17,13.81,1008,"[{""label_uk"":""1 шт."",""grams"":180}]",180
+pear,Груша,Pear,груші,фрукти,167776,"Pears, raw, bartlett (Includes foods for USDA's Food Distribution Program)",sr_legacy_food,63,0.39,0.16,15.01,1008,"[{""label_uk"":""1 шт."",""grams"":180}]",180
+banana,Банан,Banana,банани,фрукти,173944,"Bananas, raw",sr_legacy_food,89,1.09,0.33,22.84,1008,"[{""label_uk"":""1 шт."",""grams"":120}]",120
+orange,Апельсин,Orange,апельсини,фрукти,169097,"Oranges, raw, all commercial varieties",sr_legacy_food,47,0.94,0.12,11.75,1008,"[{""label_uk"":""1 шт."",""grams"":180}]",180
+mandarin,Мандарин,Tangerine,мандарини,фрукти,169105,"Tangerines, (mandarin oranges), raw",sr_legacy_food,53,0.81,0.31,13.34,1008,"[{""label_uk"":""1 шт."",""grams"":80}]",80
+lemon,Лимон,"Lemon, without peel",,фрукти,167746,"Lemons, raw, without peel",sr_legacy_food,29,1.1,0.3,9.32,1008,"[{""label_uk"":""1 шт."",""grams"":60},{""label_uk"":""1 скибка"",""grams"":8}]",60
+grapefruit,Грейпфрут,Grapefruit,,фрукти,173033,"Grapefruit, raw, pink and red and white, all areas",sr_legacy_food,32,0.63,0.1,8.08,1008,"[{""label_uk"":""1 шт."",""grams"":250}]",250
+grapes,Виноград,Grapes,,фрукти,174683,"Grapes, red or green (European type, such as Thompson seedless), raw",sr_legacy_food,69,0.72,0.16,18.1,1008,"[{""label_uk"":""1 гроно"",""grams"":150}]",150
+peach,Персик,Peach,персики,фрукти,169928,"Peaches, yellow, raw",sr_legacy_food,39,0.91,0.25,9.54,1008,"[{""label_uk"":""1 шт."",""grams"":150}]",150
+nectarine,Нектарин,Nectarine,,фрукти,169914,"Nectarines, raw",sr_legacy_food,44,1.06,0.32,10.55,1008,"[{""label_uk"":""1 шт."",""grams"":140}]",140
+apricot,Абрикос,Apricot,абрикоси|жерделі,фрукти,171697,"Apricots, raw",sr_legacy_food,48,1.4,0.39,11.12,1008,"[{""label_uk"":""1 шт."",""grams"":35}]",35
+plum,Слива,Plum,сливи,фрукти,169949,"Plums, raw",sr_legacy_food,46,0.7,0.28,11.42,1008,"[{""label_uk"":""1 шт."",""grams"":30}]",30
+cherry_sweet,Черешня,Sweet cherries,,ягоди,171719,"Cherries, sweet, raw",sr_legacy_food,63,1.06,0.2,16.01,1008,"[{""label_uk"":""1 жменя"",""grams"":80}]",80
+cherry_sour,Вишня,Sour cherries,вишні,ягоди,173954,"Cherries, sour, red, raw",sr_legacy_food,50,1,0.3,12.18,1008,"[{""label_uk"":""1 жменя"",""grams"":80}]",80
+strawberry,Полуниця,Strawberries,суниця|клубника,ягоди,167762,"Strawberries, raw",sr_legacy_food,32,0.67,0.3,7.68,1008,"[{""label_uk"":""1 шт."",""grams"":15},{""label_uk"":""1 склянка"",""grams"":150}]",15
+raspberry,Малина,Raspberries,,ягоди,167755,"Raspberries, raw",sr_legacy_food,52,1.2,0.65,11.94,1008,"[{""label_uk"":""1 склянка"",""grams"":120}]",120
+blueberry,Чорниця,Blueberries,лохина|голубика,ягоди,171711,"Blueberries, raw",sr_legacy_food,57,0.74,0.33,14.49,1008,"[{""label_uk"":""1 склянка"",""grams"":150}]",150
+blackberry,Ожина,Blackberries,,ягоди,173946,"Blackberries, raw",sr_legacy_food,43,1.39,0.49,9.61,1008,"[{""label_uk"":""1 склянка"",""grams"":140}]",140
+currant_black,Смородина чорна,Black currants,,ягоди,173963,"Currants, european black, raw",sr_legacy_food,63,1.4,0.41,15.38,1008,"[{""label_uk"":""1 склянка"",""grams"":110}]",110
+currant_red,Смородина червона,Red currants,порічки,ягоди,173964,"Currants, red and white, raw",sr_legacy_food,56,1.4,0.2,13.8,1008,"[{""label_uk"":""1 склянка"",""grams"":110}]",110
+gooseberry,Аґрус,Gooseberries,агрус,ягоди,173030,"Gooseberries, raw",sr_legacy_food,44,0.88,0.58,10.18,1008,"[{""label_uk"":""1 склянка"",""grams"":150}]",150
+cranberry,Журавлина,Cranberries,клюква,ягоди,171722,"Cranberries, raw",sr_legacy_food,46,0.46,0.13,11.97,1008,"[{""label_uk"":""1 склянка"",""grams"":100}]",100
+mulberry,Шовковиця,Mulberries,,ягоди,169913,"Mulberries, raw",sr_legacy_food,43,1.44,0.39,9.8,1008,"[{""label_uk"":""1 склянка"",""grams"":140}]",140
+watermelon,Кавун,Watermelon,,фрукти,167765,"Watermelon, raw",sr_legacy_food,30,0.61,0.15,7.55,1008,"[{""label_uk"":""1 скибка"",""grams"":300}]",300
+melon,Диня,Cantaloupe,,фрукти,169092,"Melons, cantaloupe, raw",sr_legacy_food,34,0.84,0.19,8.16,1008,"[{""label_uk"":""1 скибка"",""grams"":200}]",200
+melon_honeydew,Диня медова,Honeydew melon,,фрукти,169911,"Melons, honeydew, raw",sr_legacy_food,36,0.54,0.14,9.09,1008,"[{""label_uk"":""1 скибка"",""grams"":200}]",200
+kiwi,Ківі,Kiwifruit,,фрукти,168153,"Kiwifruit, green, raw",sr_legacy_food,61,1.14,0.52,14.66,1008,"[{""label_uk"":""1 шт."",""grams"":75}]",75
+pineapple,Ананас,Pineapple,,фрукти,169124,"Pineapple, raw, all varieties",sr_legacy_food,50,0.54,0.12,13.12,1008,"[{""label_uk"":""1 скибка"",""grams"":80}]",80
+mango,Манго,Mango,,фрукти,169910,"Mangos, raw",sr_legacy_food,60,0.82,0.38,14.98,1008,"[{""label_uk"":""1 шт."",""grams"":300}]",300
+pomegranate,Гранат,Pomegranate,,фрукти,169134,"Pomegranates, raw",sr_legacy_food,83,1.67,1.17,18.7,1008,"[{""label_uk"":""1 шт."",""grams"":250}]",250
+persimmon,Хурма,Persimmon,,фрукти,169941,"Persimmons, japanese, raw",sr_legacy_food,70,0.58,0.19,18.59,1008,"[{""label_uk"":""1 шт."",""grams"":170}]",170
+fig,Інжир свіжий,"Figs, raw",смоква,фрукти,173021,"Figs, raw",sr_legacy_food,74,0.75,0.3,19.18,1008,"[{""label_uk"":""1 шт."",""grams"":50}]",50
+quince,Айва,Quince,,фрукти,168163,"Quinces, raw",sr_legacy_food,57,0.4,0.1,15.3,1008,"[{""label_uk"":""1 шт."",""grams"":200}]",200
+feijoa,Фейхоа,Feijoa,,фрукти,168176,"Feijoa, raw",sr_legacy_food,61,0.71,0.42,15.21,1008,"[{""label_uk"":""1 шт."",""grams"":50}]",50
+dried_apricots,Курага,Dried apricots,сушені абрикоси,сухофрукти,173941,"Apricots, dried, sulfured, uncooked",sr_legacy_food,241,3.39,0.51,62.64,1008,"[{""label_uk"":""1 шт."",""grams"":8}]",8
+prunes,Чорнослив,Prunes,сушені сливи,сухофрукти,168162,"Plums, dried (prunes), uncooked",sr_legacy_food,240,2.18,0.38,63.88,1008,"[{""label_uk"":""1 шт."",""grams"":10}]",10
+raisins,Родзинки,Raisins,ізюм,сухофрукти,168165,"Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program)",sr_legacy_food,299,3.3,0.25,79.32,1008,"[{""label_uk"":""1 ст. л."",""grams"":12}]",12
+dates,Фініки,"Dates, deglet noor",,сухофрукти,171726,"Dates, deglet noor",sr_legacy_food,282,2.45,0.39,75.03,1008,"[{""label_uk"":""1 шт."",""grams"":8}]",8
+dried_figs,Інжир сушений,Dried figs,,сухофрукти,174665,"Figs, dried, uncooked",sr_legacy_food,249,3.3,0.93,63.87,1008,"[{""label_uk"":""1 шт."",""grams"":20}]",20
+applesauce,Яблучне пюре,"Applesauce, unsweetened",пюре яблучне,фрукти,171695,"Applesauce, canned, unsweetened, without added ascorbic acid (Includes foods for USDA's Food Distribution Program)",sr_legacy_food,42,0.17,0.1,11.27,1008,"[{""label_uk"":""1 баночка"",""grams"":100}]",100
+walnuts,Волоські горіхи,Walnuts,горіхи волоські,горіхи,170187,"Nuts, walnuts, english",sr_legacy_food,654,15.23,65.21,13.71,1008,"[{""label_uk"":""1 жменя"",""grams"":30},{""label_uk"":""1 шт."",""grams"":5}]",30
+almonds,Мигдаль,Almonds,,горіхи,170567,"Nuts, almonds",sr_legacy_food,579,21.15,49.93,21.55,1008,"[{""label_uk"":""1 жменя"",""grams"":30}]",30
+hazelnuts,Фундук,Hazelnuts,ліщина,горіхи,170581,"Nuts, hazelnuts or filberts",sr_legacy_food,628,14.95,60.75,16.7,1008,"[{""label_uk"":""1 жменя"",""grams"":30}]",30
+cashews,Кеш'ю,"Cashews, raw",кешью,горіхи,170162,"Nuts, cashew nuts, raw",sr_legacy_food,553,18.22,43.85,30.19,1008,"[{""label_uk"":""1 жменя"",""grams"":30}]",30
+peanuts,Арахіс,"Peanuts, raw",земляний горіх,горіхи,172430,"Peanuts, all types, raw",sr_legacy_food,567,25.8,49.24,16.13,1008,"[{""label_uk"":""1 жменя"",""grams"":30}]",30
+peanuts_roasted,Арахіс смажений,"Peanuts, dry-roasted",,горіхи,173806,"Peanuts, all types, dry-roasted, without salt",sr_legacy_food,587,24.35,49.66,21.26,1008,"[{""label_uk"":""1 жменя"",""grams"":30}]",30
+pistachios,Фісташки,"Pistachios, roasted, salted",,горіхи,169426,"Nuts, pistachio nuts, dry roasted, with salt added",sr_legacy_food,569,21.05,45.82,27.55,1008,"[{""label_uk"":""1 жменя"",""grams"":30}]",30
+macadamia,Макадамія,Macadamia nuts,,горіхи,170178,"Nuts, macadamia nuts, raw",sr_legacy_food,718,7.91,75.77,13.82,1008,"[{""label_uk"":""1 жменя"",""grams"":30}]",30
+coconut,Кокос,"Coconut meat, raw",,горіхи,170169,"Nuts, coconut meat, raw",sr_legacy_food,354,3.33,33.49,15.23,1008,"[{""label_uk"":""100 г"",""grams"":100}]",100
+coconut_flakes,Кокосова стружка,"Desiccated coconut, sweetened",,горіхи,168586,"Nuts, coconut meat, dried (desiccated), sweetened, shredded",sr_legacy_food,501,2.88,35.49,47.67,1008,"[{""label_uk"":""1 ст. л."",""grams"":5}]",5
+sunflower_seeds,Насіння соняшника,Sunflower seed kernels,соняшникове насіння|семечки,насіння,170562,"Seeds, sunflower seed kernels, dried",sr_legacy_food,584,20.78,51.46,20,1008,"[{""label_uk"":""1 жменя"",""grams"":30}]",30
+sunflower_seeds_roasted,Насіння соняшника смажене,"Sunflower seeds, roasted, salted",семечки смажені,насіння,169418,"Seeds, sunflower seed kernels, dry roasted, with salt added",sr_legacy_food,582,19.33,49.8,24.07,1008,"[{""label_uk"":""1 жменя"",""grams"":30}]",30
+pumpkin_seeds,Гарбузове насіння,Pumpkin seed kernels,,насіння,170556,"Seeds, pumpkin and squash seed kernels, dried",sr_legacy_food,559,30.23,49.05,10.71,1008,"[{""label_uk"":""1 жменя"",""grams"":30}]",30
+sesame,Кунжут,Sesame seeds,,насіння,170150,"Seeds, sesame seeds, whole, dried",sr_legacy_food,573,17.73,49.67,23.45,1008,"[{""label_uk"":""1 ч. л."",""grams"":3}]",3
+chia,Насіння чіа,Chia seeds,чіа,насіння,170554,"Seeds, chia seeds, dried",sr_legacy_food,486,16.54,30.74,42.12,1008,"[{""label_uk"":""1 ст. л."",""grams"":12}]",12
+flax,Насіння льону,Flaxseed,льон,насіння,169414,"Seeds, flaxseed",sr_legacy_food,534,18.29,42.16,28.88,1008,"[{""label_uk"":""1 ст. л."",""grams"":10}]",10
+peanut_butter,Арахісова паста,"Peanut butter, smooth",арахісове масло,горіхи,172470,"Peanut butter, smooth style, without salt",sr_legacy_food,598,22.21,51.36,22.31,1008,"[{""label_uk"":""1 ст. л."",""grams"":16}]",16
+oil_sunflower,Олія соняшникова,Sunflower oil,олія|рослинна олія,олії,171017,"Oil, sunflower, linoleic (less than 60%)",sr_legacy_food,884,0,100,0,1008,"[{""label_uk"":""1 ч. л."",""grams"":5},{""label_uk"":""1 ст. л."",""grams"":14}]",5
+oil_olive,Олія оливкова,Olive oil,оливкова олія,олії,171413,"Oil, olive, salad or cooking",sr_legacy_food,884,0,100,0,1008,"[{""label_uk"":""1 ч. л."",""grams"":5},{""label_uk"":""1 ст. л."",""grams"":14}]",5
+oil_canola,Олія ріпакова,Canola oil,,олії,172336,"Oil, canola",sr_legacy_food,884,0,100,0,1008,"[{""label_uk"":""1 ст. л."",""grams"":14}]",14
+oil_coconut,Олія кокосова,Coconut oil,,олії,171412,"Oil, coconut",sr_legacy_food,892,0,99.06,0,1008,"[{""label_uk"":""1 ст. л."",""grams"":14}]",14
+oil_sesame,Олія кунжутна,Sesame oil,,олії,171016,"Oil, sesame, salad or cooking",sr_legacy_food,884,0,100,0,1008,"[{""label_uk"":""1 ч. л."",""grams"":5}]",5
+oil_flax,Олія лляна,Flaxseed oil,,олії,167702,"Oil, flaxseed, cold pressed",sr_legacy_food,884,0.11,99.98,0,1008,"[{""label_uk"":""1 ст. л."",""grams"":14}]",14
+margarine,Маргарин,Margarine 80%,спред,жири,171040,"Margarine, regular, 80% fat, composite, stick, without salt, with added vitamin D",sr_legacy_food,717,0.16,80.71,0.7,1008,"[{""label_uk"":""1 ч. л."",""grams"":5}]",5
+mayonnaise,Майонез,Mayonnaise,,соуси,171009,"Salad dressing, mayonnaise, regular",sr_legacy_food,680,0.96,74.85,0.57,1008,"[{""label_uk"":""1 ст. л."",""grams"":15}]",15
+mayonnaise_light,Майонез легкий,"Mayonnaise, reduced fat",,соуси,171443,"Mayonnaise, reduced fat, with olive oil",sr_legacy_food,361,0.37,40,0,1008,"[{""label_uk"":""1 ст. л."",""grams"":15}]",15
+mustard,Гірчиця,"Mustard, prepared",,соуси,172234,"Mustard, prepared, yellow",sr_legacy_food,60,3.74,3.34,5.83,1008,"[{""label_uk"":""1 ч. л."",""grams"":5}]",5
+soy_sauce,Соєвий соус,Soy sauce,,соуси,174277,Soy sauce made from soy and wheat (shoyu),sr_legacy_food,53,8.14,0.57,4.93,1008,"[{""label_uk"":""1 ст. л."",""grams"":16}]",16
+horseradish,Хрін,"Horseradish, prepared",,соуси,173472,"Horseradish, prepared",sr_legacy_food,48,1.18,0.69,11.29,1008,"[{""label_uk"":""1 ч. л."",""grams"":5}]",5
+pesto,Песто,Pesto sauce,,соуси,171579,"Sauce, pesto, ready-to-serve, refrigerated",sr_legacy_food,418,9.83,37.6,10.09,1008,"[{""label_uk"":""1 ст. л."",""grams"":15}]",15
+teriyaki,Соус теріякі,Teriyaki sauce,,соуси,171167,"Sauce, teriyaki, ready-to-serve",sr_legacy_food,89,5.93,0.02,15.56,1008,"[{""label_uk"":""1 ст. л."",""grams"":18}]",18
+dressing_italian,Заправка італійська,Italian dressing,,соуси,171019,"Salad dressing, italian dressing, commercial, regular",sr_legacy_food,240,0.41,21.12,12.12,1008,"[{""label_uk"":""1 ст. л."",""grams"":15}]",15
+dressing_caesar,Соус цезар,Caesar dressing,,соуси,169055,"Salad dressing, caesar dressing, regular",sr_legacy_food,542,2.17,57.85,3.3,1008,"[{""label_uk"":""1 ст. л."",""grams"":15}]",15
+vinegar,Оцет,"Vinegar, distilled",,соуси,172237,"Vinegar, distilled",sr_legacy_food,18,0,0,0.04,1008,"[{""label_uk"":""1 ст. л."",""grams"":15}]",15
+vinegar_balsamic,Бальзамічний оцет,Balsamic vinegar,,соуси,172241,"Vinegar, balsamic",sr_legacy_food,88,0.49,0,17.03,1008,"[{""label_uk"":""1 ст. л."",""grams"":16}]",16
+hummus,Хумус,Hummus,,бобові,172454,"Hummus, home prepared",sr_legacy_food,177,4.86,8.59,20.12,1008,"[{""label_uk"":""1 ст. л."",""grams"":15}]",15
+sugar,Цукор,"Sugar, granulated",,солодощі,169655,"Sugars, granulated",sr_legacy_food,387,0,0,99.98,1008,"[{""label_uk"":""1 ч. л."",""grams"":5},{""label_uk"":""1 ст. л."",""grams"":15}]",5
+sugar_brown,Цукор коричневий,Brown sugar,,солодощі,168833,"Sugars, brown",sr_legacy_food,380,0.12,0,98.09,1008,"[{""label_uk"":""1 ч. л."",""grams"":5}]",5
+powdered_sugar,Цукрова пудра,Powdered sugar,,солодощі,169656,"Sugars, powdered",sr_legacy_food,389,0,0,99.77,1008,"[{""label_uk"":""1 ст. л."",""grams"":8}]",8
+honey,Мед,Honey,,солодощі,169640,Honey,sr_legacy_food,304,0.3,0,82.4,1008,"[{""label_uk"":""1 ч. л."",""grams"":8},{""label_uk"":""1 ст. л."",""grams"":21}]",8
+jam,Варення,Jam,джем|повидло|конфітюр,солодощі,169641,Jams and preserves,sr_legacy_food,278,0.37,0.07,68.86,1008,"[{""label_uk"":""1 ч. л."",""grams"":7},{""label_uk"":""1 ст. л."",""grams"":20}]",7
+marmalade_orange,Мармелад апельсиновий,Orange marmalade,,солодощі,168819,"Marmalade, orange",sr_legacy_food,246,0.3,0,66.3,1008,"[{""label_uk"":""1 ст. л."",""grams"":20}]",20
+maple_syrup,Кленовий сироп,Maple syrup,,солодощі,169661,"Syrups, maple",sr_legacy_food,260,0.04,0.06,67.04,1008,"[{""label_uk"":""1 ст. л."",""grams"":20}]",20
+chocolate_milk,Шоколад молочний,Milk chocolate,,солодощі,167587,"Candies, milk chocolate",sr_legacy_food,535,7.65,29.66,59.4,1008,"[{""label_uk"":""1 плитка"",""grams"":100},{""label_uk"":""1 шматочок"",""grams"":5}]",100
+chocolate_dark,Шоколад чорний 70 %,Dark chocolate 70-85%,гіркий шоколад,солодощі,170273,"Chocolate, dark, 70-85% cacao solids",sr_legacy_food,598,7.79,42.63,45.9,1008,"[{""label_uk"":""1 плитка"",""grams"":100},{""label_uk"":""1 шматочок"",""grams"":5}]",100
+chocolate_dark_50,Шоколад чорний 50 %,Dark chocolate 45-59%,,солодощі,170271,"Chocolate, dark, 45- 59% cacao solids",sr_legacy_food,546,4.88,31.28,61.17,1008,"[{""label_uk"":""1 плитка"",""grams"":100}]",100
+cocoa_powder,Какао-порошок,"Cocoa powder, unsweetened",какао,солодощі,169593,"Cocoa, dry powder, unsweetened",sr_legacy_food,228,19.6,13.7,57.9,1008,"[{""label_uk"":""1 ч. л."",""grams"":5}]",5
+marshmallow,Зефір,Marshmallows,маршмелоу|пастила,солодощі,167995,"Candies, marshmallows",sr_legacy_food,318,1.8,0.2,81.3,1008,"[{""label_uk"":""1 шт."",""grams"":30}]",30
+halva,Халва,Halavah,,солодощі,167996,"Candies, halavah, plain",sr_legacy_food,469,12.49,21.52,60.49,1008,"[{""label_uk"":""1 шматок"",""grams"":30}]",30
+caramel_candy,Карамельки,Caramels,іриски,солодощі,167974,"Candies, caramels",sr_legacy_food,382,4.6,8.1,77,1008,"[{""label_uk"":""1 шт."",""grams"":10}]",10
+hard_candy,Льодяники,Hard candy,цукерки,солодощі,167990,"Candies, hard",sr_legacy_food,394,0,0.2,98,1008,"[{""label_uk"":""1 шт."",""grams"":5}]",5
+gummies,Мармелад жувальний,Gumdrops,желейки,солодощі,167989,"Candies, gumdrops, starch jelly pieces",sr_legacy_food,396,0,0,98.9,1008,"[{""label_uk"":""1 шт."",""grams"":3}]",3
+cookies_butter,Печиво вершкове,Butter cookies,печиво,солодощі,172819,"Cookies, butter, commercially prepared, unenriched",sr_legacy_food,467,6.1,18.8,68.9,1008,"[{""label_uk"":""1 шт."",""grams"":8}]",8
+cookies_oatmeal,Печиво вівсяне,Oatmeal cookies,,солодощі,172725,"Cookies, oatmeal, commercially prepared, regular",sr_legacy_food,450,6.2,18.1,68.7,1008,"[{""label_uk"":""1 шт."",""grams"":15}]",15
+cookies_choc_chip,Печиво з шоколадом,Chocolate chip cookies,,солодощі,172716,"Cookies, chocolate chip, commercially prepared, regular, higher fat, enriched",sr_legacy_food,492,5.1,24.72,65.36,1008,"[{""label_uk"":""1 шт."",""grams"":12}]",12
+cake_sponge,Бісквіт,Sponge cake,,випічка,172706,"Cake, sponge, commercially prepared",sr_legacy_food,290,5.4,2.7,61,1008,"[{""label_uk"":""1 шматок"",""grams"":60}]",60
+cake_pound,Кекс,Pound cake,,випічка,172704,"Cake, pound, commercially prepared, butter (includes fresh and frozen)",sr_legacy_food,353,5,13.96,53.64,1008,"[{""label_uk"":""1 шматок"",""grams"":60}]",60
+cake_chocolate,Торт шоколадний,Chocolate cake with frosting,торт,випічка,174934,"Cake, chocolate, commercially prepared with chocolate frosting, in-store bakery",sr_legacy_food,389,3.48,20.05,52.84,1008,"[{""label_uk"":""1 шматок"",""grams"":100}]",100
+doughnut,Пончик,"Doughnut, glazed",донат,випічка,172758,"Doughnuts, yeast-leavened, glazed, enriched (includes honey buns)",sr_legacy_food,421,6.14,22.7,47.93,1008,"[{""label_uk"":""1 шт."",""grams"":60}]",60
+pie_apple,Пиріг яблучний,Apple pie,шарлотка,випічка,175011,"Pie, apple, commercially prepared, enriched flour",sr_legacy_food,237,1.9,11,34,1008,"[{""label_uk"":""1 шматок"",""grams"":120}]",120
+puff_pastry,Листкове тісто випечене,"Puff pastry, baked",листкова випічка,випічка,172738,"Puff pastry, frozen, ready-to-bake, baked",sr_legacy_food,558,7.4,38.5,45.7,1008,"[{""label_uk"":""1 шт."",""grams"":50}]",50
+danish_cheese,Булочка з сиром,Cheese danish,ватрушка,випічка,172754,"Danish pastry, cheese",sr_legacy_food,374,8,21.9,37.2,1008,"[{""label_uk"":""1 шт."",""grams"":70}]",70
+cinnamon_roll,Булочка з корицею,Cinnamon roll,синабон,випічка,172799,"Sweet rolls, cinnamon, refrigerated dough with frosting, baked",sr_legacy_food,362,5.4,13.2,56.1,1008,"[{""label_uk"":""1 шт."",""grams"":70}]",70
+muffin,Мафін,Blueberry muffin,кекс,випічка,172765,"Muffins, blueberry, commercially prepared (Includes mini-muffins)",sr_legacy_food,375,4.49,16.07,53,1008,"[{""label_uk"":""1 шт."",""grams"":110}]",110
+waffles,Вафлі,"Waffles, plain",,випічка,175038,"Waffles, plain, frozen, ready-to-heat",sr_legacy_food,285,6.47,9.7,42.98,1008,"[{""label_uk"":""1 шт."",""grams"":35}]",35
+pancakes,Млинці,"Pancakes, plain",оладки|панкейки|млинець,готові страви,175009,"Pancakes, plain, prepared from recipe",sr_legacy_food,227,6.4,9.7,28.3,1008,"[{""label_uk"":""1 шт."",""grams"":40}]",40
+french_toast,Грінки солодкі,French toast,,готові страви,174998,"French toast, prepared from recipe, made with low fat (2%) milk",sr_legacy_food,229,7.7,10.8,25,1008,"[{""label_uk"":""1 шт."",""grams"":65}]",65
+pudding_chocolate,Пудинг шоколадний,Chocolate pudding,,солодощі,168778,"Puddings, chocolate, ready-to-eat",sr_legacy_food,142,2.09,4.6,23.01,1008,"[{""label_uk"":""1 баночка"",""grams"":110}]",110
+gelatin_dessert,Желе,Gelatin dessert,,солодощі,169596,"Gelatin desserts, dry mix, prepared with water",sr_legacy_food,60,1.22,0,14.19,1008,"[{""label_uk"":""1 порція"",""grams"":150}]",150
+sherbet,Сорбет,Orange sherbet,,солодощі,167577,"Sherbet, orange",sr_legacy_food,144,1.1,2,30.4,1008,"[{""label_uk"":""1 кулька"",""grams"":60}]",60
+chips,Чипси картопляні,Potato chips,чипси,снеки,169677,"Snacks, potato chips, plain, salted",sr_legacy_food,532,6.39,33.98,53.83,1008,"[{""label_uk"":""1 пачка"",""grams"":60},{""label_uk"":""1 жменя"",""grams"":20}]",60
+corn_chips,Кукурудзяні чипси,Corn chips,начос,снеки,167537,"Snacks, corn-based, extruded, chips, plain",sr_legacy_food,539,6.17,33.36,57.27,1008,"[{""label_uk"":""1 жменя"",""grams"":20}]",20
+popcorn,Попкорн,"Popcorn, air-popped",,снеки,167959,"Snacks, popcorn, air-popped",sr_legacy_food,387,12.94,4.54,77.78,1008,"[{""label_uk"":""1 склянка"",""grams"":8}]",8
+popcorn_oil,Попкорн у мікрохвильовці,"Popcorn, oil-popped",,снеки,167549,"Snacks, popcorn, oil-popped, microwave, regular flavor, no trans fat",sr_legacy_food,583,7.29,43.55,45.06,1008,"[{""label_uk"":""1 пачка"",""grams"":90}]",90
+pretzels,Брецелі,Pretzels,соломка,снеки,167555,"Snacks, pretzels, hard, plain, salted",sr_legacy_food,384,10.04,2.93,80.39,1008,"[{""label_uk"":""1 жменя"",""grams"":30}]",30
+granola_bar,Батончик злаковий,Granola bar,мюслі-батончик,снеки,167542,"Snacks, granola bars, hard, plain",sr_legacy_food,471,10.1,19.8,64.4,1008,"[{""label_uk"":""1 шт."",""grams"":25}]",25
+trail_mix,Горіхова суміш,Trail mix,суміш горіхів,снеки,167561,"Snacks, trail mix, regular",sr_legacy_food,462,13.8,29.4,44.9,1008,"[{""label_uk"":""1 жменя"",""grams"":30}]",30
+granola,Гранола,Granola,мюслі запечені,снідки,171646,"Cereals ready-to-eat, granola, homemade",sr_legacy_food,489,13.67,24.31,53.88,1008,"[{""label_uk"":""1 порція"",""grams"":50}]",50
+corn_flakes,Кукурудзяні пластівці,Corn flakes,пластівці,снідки,174648,"Cereals ready-to-eat, RALSTON Corn Flakes",sr_legacy_food,384,5.9,0.91,88.01,1008,"[{""label_uk"":""1 порція"",""grams"":30}]",30
+coffee,Кава чорна,"Coffee, brewed",кава|американо,напої,171890,"Beverages, coffee, brewed, prepared with tap water",sr_legacy_food,1,0.12,0.02,0,1008,"[{""label_uk"":""1 чашка"",""grams"":200}]",200
+espresso,Еспресо,Espresso,,напої,171891,"Beverages, coffee, brewed, espresso, restaurant-prepared",sr_legacy_food,9,0.12,0.18,1.67,1008,"[{""label_uk"":""1 чашка"",""grams"":30}]",30
+coffee_instant,Кава розчинна,"Instant coffee, prepared",,напої,174130,"Beverages, coffee, instant, regular, prepared with water",sr_legacy_food,2,0.1,0,0.34,1008,"[{""label_uk"":""1 чашка"",""grams"":200}]",200
+tea_black,Чай чорний,"Black tea, brewed",чай,напої,173227,"Beverages, tea, black, brewed, prepared with tap water",sr_legacy_food,1,0,0,0.3,1008,"[{""label_uk"":""1 чашка"",""grams"":250}]",250
+tea_green,Чай зелений,"Green tea, brewed",,напої,171917,"Beverages, tea, green, brewed, regular",sr_legacy_food,1,0.22,0,0,1008,"[{""label_uk"":""1 чашка"",""grams"":250}]",250
+cocoa_drink,Какао з молоком,Hot cocoa,какао напій,напої,171277,"Milk, chocolate beverage, hot cocoa, homemade",sr_legacy_food,77,3.52,2.34,10.74,1008,"[{""label_uk"":""1 чашка"",""grams"":250}]",250
+juice_orange,Сік апельсиновий,Orange juice,,напої,169100,"Orange juice, chilled, includes from concentrate",sr_legacy_food,49,0.68,0.12,11.54,1008,"[{""label_uk"":""1 склянка"",""grams"":250}]",250
+juice_apple,Сік яблучний,Apple juice,,напої,173933,"Apple juice, canned or bottled, unsweetened, without added ascorbic acid",sr_legacy_food,46,0.1,0.13,11.3,1008,"[{""label_uk"":""1 склянка"",""grams"":250}]",250
+juice_tomato,Сік томатний,Tomato juice,,напої,170545,"Tomato juice, canned, without salt added",sr_legacy_food,17,0.85,0.29,3.53,1008,"[{""label_uk"":""1 склянка"",""grams"":250}]",250
+juice_grape,Сік виноградний,Grape juice,,напої,173042,"Grape juice, canned or bottled, unsweetened, without added ascorbic acid",sr_legacy_food,60,0.37,0.13,14.77,1008,"[{""label_uk"":""1 склянка"",""grams"":250}]",250
+juice_vegetable,Сік овочевий,Vegetable juice,,напої,170063,"Vegetable juice cocktail, canned",sr_legacy_food,22,0.93,0.31,3.87,1008,"[{""label_uk"":""1 склянка"",""grams"":250}]",250
+cranberry_drink,Морс журавлиновий,Cranberry juice cocktail,,напої,171903,"Cranberry juice cocktail, bottled",sr_legacy_food,54,0,0.1,13.52,1008,"[{""label_uk"":""1 склянка"",""grams"":250}]",250
+cola,Кола,Cola,газована вода солодка,напої,174852,"Beverages, carbonated, cola, regular",sr_legacy_food,42,0,0.25,10.36,1008,"[{""label_uk"":""1 банка"",""grams"":330},{""label_uk"":""1 склянка"",""grams"":250}]",330
+lemonade_soda,Лимонад,Lemon-lime soda,спрайт,напої,173205,"Beverages, carbonated, lemon-lime soda, no caffeine",sr_legacy_food,41,0.09,0,10.42,1008,"[{""label_uk"":""1 банка"",""grams"":330}]",330
+energy_drink,Енергетик,Energy drink,,напої,171935,"Beverages, Energy Drink, Monster, fortified with vitamins C, B2, B3, B6, B12",sr_legacy_food,47,0.47,0,11.28,1008,"[{""label_uk"":""1 банка"",""grams"":500}]",500
+water,Вода,Water,,напої,174158,"Water, bottled, generic",sr_legacy_food,0,0,0,0,1008,"[{""label_uk"":""1 склянка"",""grams"":250}]",250
+soy_milk,Соєве молоко,Soy milk,,напої,172446,"Soymilk, original and vanilla, unfortified",sr_legacy_food,54,3.27,1.75,6.28,1008,"[{""label_uk"":""1 склянка"",""grams"":250}]",250
+almond_milk,Мигдальне молоко,"Almond milk, unsweetened",,напої,174832,"Beverages, almond milk, unsweetened, shelf stable",sr_legacy_food,15,0.4,0.96,1.31,1008,"[{""label_uk"":""1 склянка"",""grams"":250}]",250
+rice_milk,Рисове молоко,Rice milk,,напої,171942,"Beverages, rice milk, unsweetened",sr_legacy_food,47,0.28,0.97,9.17,1008,"[{""label_uk"":""1 склянка"",""grams"":250}]",250
+protein_powder,Протеїн сироватковий,Whey protein powder,протеїн,спортивне,173180,"Beverages, Protein powder whey based",sr_legacy_food,352,78.13,1.56,6.25,1008,"[{""label_uk"":""1 мірна ложка"",""grams"":30}]",30
+beer,Пиво,"Beer, regular",,алкоголь,168746,"Alcoholic beverage, beer, regular, all",sr_legacy_food,43,0.46,0,3.55,1008,"[{""label_uk"":""1 пляшка"",""grams"":500}]",500
+beer_light,Пиво світле легке,Light beer,,алкоголь,168749,"Alcoholic beverage, beer, light",sr_legacy_food,29,0.24,0,1.64,1008,"[{""label_uk"":""1 пляшка"",""grams"":500}]",500
+wine_red,Вино червоне сухе,Red wine,вино,алкоголь,173190,"Alcoholic beverage, wine, table, red",sr_legacy_food,85,0.07,0,2.61,1008,"[{""label_uk"":""1 келих"",""grams"":150}]",150
+wine_white,Вино біле сухе,White wine,,алкоголь,174837,"Alcoholic beverage, wine, table, white",sr_legacy_food,82,0.07,0,2.6,1008,"[{""label_uk"":""1 келих"",""grams"":150}]",150
+wine_sweet,Вино десертне,"Dessert wine, sweet",,алкоголь,173176,"Alcoholic beverage, wine, dessert, sweet",sr_legacy_food,160,0.2,0,13.69,1008,"[{""label_uk"":""1 келих"",""grams"":100}]",100
+vodka,Горілка,Vodka 40%,коньяк|віскі,алкоголь,171919,"Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 86 proof",sr_legacy_food,250,0,0,0.1,1008,"[{""label_uk"":""1 чарка"",""grams"":50}]",50
+dumplings_potato,Вареники з картоплею,Potato or cheese dumplings,вареники|пироги,готові страви,169779,"Dumpling, potato- or cheese-filled, frozen",sr_legacy_food,195,5.26,6.14,29.64,1008,"[{""label_uk"":""1 шт."",""grams"":25},{""label_uk"":""1 порція"",""grams"":250}]",25
+potato_pancakes,Деруни,Potato pancakes,дерунi|драники,готові страви,170092,Potato pancakes,sr_legacy_food,268,6.08,14.76,27.81,1008,"[{""label_uk"":""1 шт."",""grams"":60}]",60
+fries,Картопля фрі,French fries,фрі,готові страви,170698,"Fast foods, potato, french fried in vegetable oil",sr_legacy_food,312,3.43,14.73,41.44,1008,"[{""label_uk"":""1 порція"",""grams"":120}]",120
+fries_oven,Картопля фрі запечена,Oven-baked fries,,готові страви,168445,"Potatoes, french fried, steak fries, salt added in processing, frozen, oven-heated",sr_legacy_food,148,2.57,3.76,26.98,1008,"[{""label_uk"":""1 порція"",""grams"":120}]",120
+pizza_cheese,Піца сирна,Cheese pizza,маргарита|піца,готові страви,170317,"Pizza, cheese topping, regular crust, frozen, cooked",sr_legacy_food,268,10.36,12.28,29.02,1008,"[{""label_uk"":""1 шматок"",""grams"":110}]",110
+pizza_meat,Піца з мʼясом,Meat and vegetable pizza,,готові страви,170715,"Pizza, meat and vegetable topping, regular crust, frozen, cooked",sr_legacy_food,276,11.28,14.43,25.14,1008,"[{""label_uk"":""1 шматок"",""grams"":120}]",120
+hamburger,Гамбургер,Hamburger,бургер,готові страви,170694,"Fast foods, hamburger; single, regular patty; with condiments",sr_legacy_food,263,13.3,10.18,29.57,1008,"[{""label_uk"":""1 шт."",""grams"":110}]",110
+cheeseburger,Чизбургер,Cheeseburger,,готові страви,170691,"Fast foods, cheeseburger; single, regular patty, with condiments",sr_legacy_food,270,13.49,12.9,25.46,1008,"[{""label_uk"":""1 шт."",""grams"":120}]",120
+nuggets,Нагетси курячі,Chicken nuggets,,готові страви,172112,"Chicken, nuggets, white meat, precooked, frozen, not reheated",sr_legacy_food,261,14.36,15.42,16.24,1008,"[{""label_uk"":""1 шт."",""grams"":16}]",16
+chicken_breaded,Курка в паніровці,Breaded chicken tenders,,готові страви,171514,"Chicken breast tenders, breaded, cooked, microwaved",sr_legacy_food,252,16.35,12.89,17.56,1008,"[{""label_uk"":""1 шт."",""grams"":40}]",40
+meatballs,Фрикадельки,"Meatballs, frozen",тефтелі,готові страви,171638,"Meatballs, frozen, Italian style",sr_legacy_food,286,14.4,22.21,8.06,1008,"[{""label_uk"":""1 шт."",""grams"":30}]",30
+mac_cheese,Макарони з сиром,Macaroni and cheese,,готові страви,169770,"Macaroni and cheese, box mix with cheese sauce, prepared",sr_legacy_food,164,6.68,4.99,23.1,1008,"[{""label_uk"":""1 порція"",""grams"":200}]",200
+lasagna,Лазанья,Cheese lasagna,,готові страви,168960,"Lasagna, cheese, frozen, unprepared",sr_legacy_food,145,5.06,4.22,21.61,1008,"[{""label_uk"":""1 порція"",""grams"":250}]",250
+spaghetti_meatballs,Спагеті з фрикадельками,Spaghetti with meatballs,,готові страви,172099,"Spaghetti, with meatballs in tomato sauce, canned",sr_legacy_food,100,4.37,4.11,11.45,1008,"[{""label_uk"":""1 порція"",""grams"":250}]",250
+tortellini,Тортеліні з сиром,Cheese tortellini,равіолі,готові страви,172094,"Tortellini, pasta with cheese filling, fresh-refrigerated, as purchased",sr_legacy_food,307,13.5,7.23,47,1008,"[{""label_uk"":""1 порція"",""grams"":100}]",100
+fried_rice,Смажений рис,Fried rice,,готові страви,167668,"Restaurant, Chinese, fried rice, without meat",sr_legacy_food,174,4.05,2.96,32.79,1008,"[{""label_uk"":""1 порція"",""grams"":200}]",200
+chili_con_carne,Чилі кон карне,Chili con carne with beans,,готові страви,172097,"Chili con carne with beans, canned entree",sr_legacy_food,107,5.8,3.47,13.1,1008,"[{""label_uk"":""1 порція"",""grams"":250}]",250
+beef_stew_canned,Рагу яловиче,Beef stew,,готові страви,173330,"Beef stew, canned entree",sr_legacy_food,99,4.41,5.53,7.85,1008,"[{""label_uk"":""1 порція"",""grams"":250}]",250
+pasta_fresh,Паста свіжа,Fresh pasta,,макарони,169727,"Pasta, fresh-refrigerated, plain, as purchased",sr_legacy_food,288,11.31,2.3,54.73,1008,"[{""label_uk"":""1 порція"",""grams"":100}]",100
+cottage_cheese_veg,Сир кисломолочний із зеленню,Cottage cheese with vegetables,,молочні,169078,"Cheese, cottage, with vegetables",sr_legacy_food,95,10.9,4.2,3,1008,"[{""label_uk"":""1 порція"",""grams"":150}]",150
+cornbread,Кукурудзяний хліб,Cornbread,,хліб,174910,"Bread, cornbread, prepared from recipe, made with low fat (2%) milk",sr_legacy_food,266,6.7,7.1,43.5,1008,"[{""label_uk"":""1 шматок"",""grams"":60}]",60
+potato_hash_brown,Картопля смажена,Hash brown potatoes,смажена картопля,готові страви,170036,"Potatoes, hash brown, home-prepared",sr_legacy_food,265,3,12.52,35.11,1008,"[{""label_uk"":""1 порція"",""grams"":150}]",150
+gravy_mushroom,Соус грибний,Mushroom gravy,,соуси,171170,"Gravy, mushroom, canned",sr_legacy_food,50,1.26,2.71,5.47,1008,"[{""label_uk"":""1 ст. л."",""grams"":15}]",15
+spice_black_pepper,Перець чорний мелений,Black pepper,,спеції,170931,"Spices, pepper, black",sr_legacy_food,251,10.39,3.26,63.95,1008,"[{""label_uk"":""1 ч. л."",""grams"":2}]",2
+spice_paprika,Паприка,Paprika,,спеції,171329,"Spices, paprika",sr_legacy_food,282,14.14,12.89,53.99,1008,"[{""label_uk"":""1 ч. л."",""grams"":2}]",2
+spice_cinnamon,Кориця,Cinnamon,,спеції,171320,"Spices, cinnamon, ground",sr_legacy_food,247,3.99,1.24,80.59,1008,"[{""label_uk"":""1 ч. л."",""grams"":3}]",3
+salt,Сіль,Salt,,спеції,173468,"Salt, table",sr_legacy_food,0,0,0,0,1008,"[{""label_uk"":""1 ч. л."",""grams"":6}]",6
+cornstarch,Крохмаль кукурудзяний,Cornstarch,крохмаль,борошно,169698,Cornstarch,sr_legacy_food,381,0.26,0.05,91.27,1008,"[{""label_uk"":""1 ст. л."",""grams"":10}]",10
+gelatin,Желатин,Gelatin powder,,інше,169599,"Gelatins, dry powder, unsweetened",sr_legacy_food,335,85.6,0.1,0,1008,"[{""label_uk"":""1 ч. л."",""grams"":5}]",5

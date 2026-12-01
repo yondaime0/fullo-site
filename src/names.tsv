@@ -1,0 +1,449 @@
+buckwheat|Buchweizen|Kasza gryczana|Trigo sarraceno|Sarrasin|Grano saraceno|Trigo sarraceno
+buckwheat_roasted_dry|Buchweizen geröstet, roh|Kasza gryczana prażona, sucha|Trigo sarraceno tostado, crudo|Sarrasin grillé (kasha), cru|Grano saraceno tostato, crudo|Trigo sarraceno torrado, cru
+buckwheat_cooked|Buchweizen gekocht|Kasza gryczana gotowana|Trigo sarraceno cocido|Sarrasin cuit|Grano saraceno cotto|Trigo sarraceno cozido
+buckwheat_flour|Buchweizenmehl|Mąka gryczana|Harina de trigo sarraceno|Farine de sarrasin|Farina di grano saraceno|Farinha de trigo sarraceno
+rice_white_dry|Weißer Reis, roh|Ryż biały suchy|Arroz blanco crudo|Riz blanc cru|Riso bianco crudo|Arroz branco cru
+rice_white_cooked|Weißer Reis, gekocht|Ryż biały gotowany|Arroz blanco cocido|Riz blanc cuit|Riso bianco cotto|Arroz branco cozido
+rice_round_dry|Rundkornreis, roh|Ryż okrągłoziarnisty suchy|Arroz redondo crudo|Riz rond cru|Riso a chicco tondo crudo|Arroz de grão curto cru
+rice_brown_dry|Naturreis, roh|Ryż brązowy suchy|Arroz integral crudo|Riz complet cru|Riso integrale crudo|Arroz integral cru
+rice_brown_cooked|Naturreis, gekocht|Ryż brązowy gotowany|Arroz integral cocido|Riz complet cuit|Riso integrale cotto|Arroz integral cozido
+oats_dry|Haferflocken|Płatki owsiane|Copos de avena|Flocons d'avoine|Fiocchi d'avena|Flocos de aveia
+oatmeal_water|Haferbrei mit Wasser|Owsianka na wodzie|Gachas de avena con agua|Porridge d'avoine à l'eau|Porridge d'avena con acqua|Mingau de aveia com água
+millet_dry|Hirse, roh|Kasza jaglana sucha|Mijo crudo|Millet cru|Miglio crudo|Painço cru
+millet_cooked|Hirse, gekocht|Kasza jaglana gotowana|Mijo cocido|Millet cuit|Miglio cotto|Painço cozido
+barley_pearl_dry|Perlgraupen, roh|Kasza pęczak sucha|Cebada perlada cruda|Orge perlé cru|Orzo perlato crudo|Cevada perolada crua
+barley_pearl_cooked|Perlgraupen, gekocht|Kasza pęczak gotowana|Cebada perlada cocida|Orge perlé cuit|Orzo perlato cotto|Cevada perolada cozida
+bulgur_dry|Bulgur, roh|Kasza bulgur sucha|Bulgur crudo|Boulgour cru|Bulgur crudo|Triguilho cru
+bulgur_cooked|Bulgur, gekocht|Kasza bulgur gotowana|Bulgur cocido|Boulgour cuit|Bulgur cotto|Triguilho cozido
+couscous_dry|Couscous, roh|Kuskus suchy|Cuscús crudo|Semoule de couscous crue|Couscous crudo|Cuscuz marroquino cru
+couscous_cooked|Couscous, gekocht|Kuskus gotowany|Cuscús cocido|Semoule de couscous cuite|Couscous cotto|Cuscuz marroquino cozido
+semolina_dry|Grieß|Kasza manna|Sémola de trigo|Semoule de blé|Semolino|Semolina
+semolina_cooked|Grießbrei mit Wasser|Kasza manna na wodzie|Sémola cocida con agua|Semoule cuite à l'eau|Semolino cotto in acqua|Semolina cozida com água
+quinoa_dry|Quinoa, roh|Komosa ryżowa sucha|Quinoa cruda|Quinoa cru|Quinoa cruda|Quinoa crua
+quinoa_cooked|Quinoa, gekocht|Komosa ryżowa gotowana|Quinoa cocida|Quinoa cuit|Quinoa cotta|Quinoa cozida
+corn_grits_dry|Maisgrieß, roh|Kasza kukurydziana sucha|Sémola de maíz cruda|Semoule de maïs crue|Semola di mais cruda|Canjiquinha crua
+corn_grits_cooked|Maisgrieß, gekocht|Kasza kukurydziana gotowana|Sémola de maíz cocida|Semoule de maïs cuite|Semola di mais cotta|Canjiquinha cozida
+flour_wheat|Weizenmehl|Mąka pszenna|Harina de trigo|Farine de blé|Farina di frumento|Farinha de trigo
+cornmeal|Maismehl|Mąka kukurydziana|Harina de maíz|Farine de maïs|Farina di mais|Fubá
+pasta_dry|Nudeln, roh|Makaron suchy|Pasta seca|Pâtes crues|Pasta secca|Macarrão cru
+pasta_cooked|Nudeln, gekocht|Makaron gotowany|Pasta cocida|Pâtes cuites|Pasta cotta|Macarrão cozido
+egg_noodles_cooked|Eiernudeln, gekocht|Makaron jajeczny gotowany|Fideos al huevo cocidos|Nouilles aux œufs cuites|Pasta all'uovo cotta|Macarrão com ovos cozido
+rice_noodles_cooked|Reisnudeln, gekocht|Makaron ryżowy gotowany|Fideos de arroz cocidos|Nouilles de riz cuites|Noodles di riso cotti|Macarrão de arroz cozido
+bread_white|Weißbrot|Chleb biały|Pan blanco|Pain blanc|Pane bianco|Pão branco
+bread_wholewheat|Vollkornbrot|Chleb pełnoziarnisty|Pan integral|Pain complet|Pane integrale|Pão integral
+bread_rye|Roggenbrot|Chleb żytni|Pan de centeno|Pain de seigle|Pane di segale|Pão de centeio
+bun|Brötchen|Bułka|Panecillo|Petit pain|Panino|Pãozinho
+burger_bun|Burgerbrötchen|Bułka do hamburgera|Pan de hamburguesa|Pain à burger|Panino per hamburger|Pão de hambúrguer
+pita|Pitabrot|Chleb pita|Pan de pita|Pain pita|Pane pita|Pão pita
+lavash|Weizentortilla|Tortilla pszenna|Tortilla de trigo|Tortilla de blé|Tortilla di frumento|Tortilha de trigo
+crispbread_rye|Roggenknäckebrot|Pieczywo chrupkie żytnie|Pan crujiente de centeno|Pain croustillant de seigle|Pane croccante di segale|Pão crocante de centeio
+crackers|Salzcracker|Krakersy|Galletas saladas|Crackers salés|Cracker salati|Biscoito de água e sal
+croissant|Croissant|Croissant|Cruasán|Croissant|Cornetto al burro|Croissant
+bagel|Bagel|Bajgiel|Bagel|Bagel|Bagel|Bagel
+breadcrumbs|Semmelbrösel|Bułka tarta|Pan rallado|Chapelure|Pangrattato|Farinha de rosca
+peas_split_cooked|Schälerbsen, gekocht|Groch łuskany gotowany|Guisantes secos cocidos|Pois cassés cuits|Piselli spezzati cotti|Ervilha partida cozida
+lentils_dry|Linsen, roh|Soczewica sucha|Lentejas crudas|Lentilles crues|Lenticchie secche|Lentilha crua
+lentils_cooked|Linsen, gekocht|Soczewica gotowana|Lentejas cocidas|Lentilles cuites|Lenticchie cotte|Lentilha cozida
+chickpeas_dry|Kichererbsen, roh|Ciecierzyca sucha|Garbanzos crudos|Pois chiches crus|Ceci secchi|Grão-de-bico cru
+chickpeas_cooked|Kichererbsen, gekocht|Ciecierzyca gotowana|Garbanzos cocidos|Pois chiches cuits|Ceci cotti|Grão-de-bico cozido
+beans_red_dry|Kidneybohnen, roh|Fasola czerwona sucha|Alubias rojas crudas|Haricots rouges crus|Fagioli rossi secchi|Feijão vermelho cru
+beans_red_cooked|Kidneybohnen, gekocht|Fasola czerwona gotowana|Alubias rojas cocidas|Haricots rouges cuits|Fagioli rossi cotti|Feijão vermelho cozido
+beans_white_dry|Weiße Bohnen, roh|Fasola biała sucha|Alubias blancas crudas|Haricots blancs crus|Fagioli bianchi secchi|Feijão branco cru
+beans_white_cooked|Weiße Bohnen, gekocht|Fasola biała gotowana|Alubias blancas cocidas|Haricots blancs cuits|Fagioli bianchi cotti|Feijão branco cozido
+milk_whole|Vollmilch 3,5 %|Mleko 3,2 %|Leche entera|Lait entier|Latte intero|Leite integral
+milk_2|Milch 2 %|Mleko 2 %|Leche semidesnatada 2 %|Lait demi-écrémé 2 %|Latte parzialmente scremato 2 %|Leite semidesnatado 2 %
+milk_1|Milch 1 %|Mleko 1 %|Leche 1 %|Lait 1 %|Latte 1 %|Leite 1 %
+milk_skim|Magermilch|Mleko odtłuszczone|Leche desnatada|Lait écrémé|Latte scremato|Leite desnatado
+kefir|Kefir, fettarm|Kefir 1 %|Kéfir bajo en grasa|Kéfir allégé|Kefir magro|Kefir magro
+buttermilk|Buttermilch|Maślanka|Suero de mantequilla|Babeurre|Latticello|Leitelho
+yogurt_plain|Naturjoghurt|Jogurt naturalny|Yogur natural|Yaourt nature|Yogurt bianco intero|Iogurte natural
+yogurt_lowfat|Naturjoghurt, fettarm|Jogurt naturalny niskotłuszczowy|Yogur natural desnatado|Yaourt nature allégé|Yogurt bianco magro|Iogurte natural magro
+yogurt_greek|Griechischer Joghurt|Jogurt grecki|Yogur griego|Yaourt grec|Yogurt greco|Iogurte grego
+yogurt_greek_0|Griechischer Joghurt 0 %|Jogurt grecki 0 %|Yogur griego 0 %|Yaourt grec 0 %|Yogurt greco 0 %|Iogurte grego 0 %
+yogurt_fruit|Fruchtjoghurt|Jogurt owocowy|Yogur de frutas|Yaourt aux fruits|Yogurt alla frutta|Iogurte de frutas
+cottage_cheese|Hüttenkäse|Serek wiejski|Queso cottage|Cottage cheese|Fiocchi di latte|Queijo cottage
+cottage_cheese_2|Hüttenkäse 2 %|Serek wiejski 2 %|Queso cottage 2 %|Cottage cheese 2 %|Fiocchi di latte 2 %|Queijo cottage 2 %
+cottage_cheese_0|Hüttenkäse, fettfrei|Serek wiejski odtłuszczony|Queso cottage desnatado|Cottage cheese 0 %|Fiocchi di latte magri|Queijo cottage desnatado
+sour_cream|Saure Sahne 20 %|Śmietana 18 %|Crema agria|Crème aigre|Panna acida|Creme azedo
+sour_cream_light|Saure Sahne 10 %|Śmietana 12 %|Crema agria ligera|Crème aigre allégée|Panna acida leggera|Creme azedo light
+cream_light|Sahne 20 %|Śmietanka 18 %|Nata ligera 20 %|Crème légère 20 %|Panna da cucina 20 %|Creme de leite leve 20 %
+cream_heavy|Schlagsahne|Śmietanka 36 %|Nata para montar|Crème entière 35 %|Panna da montare|Creme de leite fresco
+cream_10|Kaffeesahne 10 %|Śmietanka 10 %|Nata para café 10 %|Crème à café 10 %|Panna da caffè 10 %|Creme para café 10 %
+butter|Butter|Masło|Mantequilla|Beurre|Burro|Manteiga
+cheese_hard|Gouda|Ser gouda|Queso gouda|Gouda|Gouda|Queijo gouda
+cheese_cheddar|Cheddar|Ser cheddar|Queso cheddar|Cheddar|Cheddar|Queijo cheddar
+cheese_swiss|Emmentaler|Ser szwajcarski|Queso suizo|Emmental|Emmental|Queijo suíço
+cheese_mozzarella|Mozzarella|Mozzarella|Mozzarella|Mozzarella|Mozzarella|Mussarela
+cheese_mozzarella_light|Mozzarella light|Mozzarella light|Mozzarella light|Mozzarella allégée|Mozzarella light|Mussarela light
+cheese_feta|Feta|Ser feta|Queso feta|Feta|Feta|Queijo feta
+cheese_parmesan|Parmesan|Parmezan|Queso parmesano|Parmesan|Parmigiano|Queijo parmesão
+cheese_brie|Brie|Ser brie|Queso brie|Brie|Brie|Queijo brie
+cheese_camembert|Camembert|Camembert|Queso camembert|Camembert|Camembert|Queijo camembert
+cheese_cream|Frischkäse|Serek śmietankowy|Queso crema|Fromage à tartiner|Formaggio spalmabile|Cream cheese
+cheese_ricotta|Ricotta|Ricotta|Ricota|Ricotta|Ricotta|Ricota
+cheese_processed|Schmelzkäse|Ser topiony|Queso fundido|Fromage fondu|Formaggio fuso|Queijo processado
+cheese_goat|Ziegenkäse|Ser kozi|Queso de cabra|Fromage de chèvre|Formaggio di capra|Queijo de cabra
+condensed_milk|Gezuckerte Kondensmilch|Mleko skondensowane słodzone|Leche condensada|Lait concentré sucré|Latte condensato|Leite condensado
+milk_powder|Vollmilchpulver|Mleko w proszku|Leche en polvo|Lait en poudre|Latte in polvere|Leite em pó
+ice_cream_vanilla|Vanilleeis, sahnig|Lody śmietankowe|Helado de vainilla cremoso|Glace vanille riche|Gelato alla panna|Sorvete de creme
+ice_cream_regular|Vanilleeis|Lody waniliowe|Helado de vainilla|Glace à la vanille|Gelato alla vaniglia|Sorvete de baunilha
+ice_cream_chocolate|Schokoladeneis|Lody czekoladowe|Helado de chocolate|Glace au chocolat|Gelato al cioccolato|Sorvete de chocolate
+milk_chocolate_drink|Schokomilch|Mleko czekoladowe|Batido de chocolate|Lait chocolaté|Latte al cioccolato|Leite achocolatado
+egg|Ei|Jajko|Huevo|Œuf|Uovo|Ovo
+egg_boiled|Ei, hart gekocht|Jajko gotowane|Huevo cocido|Œuf dur|Uovo sodo|Ovo cozido
+egg_fried|Spiegelei|Jajko sadzone|Huevo frito|Œuf au plat|Uovo fritto|Ovo frito
+egg_scrambled|Rührei|Jajecznica|Huevos revueltos|Œufs brouillés|Uova strapazzate|Ovos mexidos
+egg_white|Eiweiß|Białko jaja|Clara de huevo|Blanc d'œuf|Albume|Clara de ovo
+egg_yolk|Eigelb|Żółtko jaja|Yema de huevo|Jaune d'œuf|Tuorlo|Gema de ovo
+chicken_breast_raw|Hähnchenbrust, roh|Pierś z kurczaka surowa|Pechuga de pollo cruda|Blanc de poulet cru|Petto di pollo crudo|Peito de frango cru
+chicken_breast_cooked|Hähnchenbrust, gebraten|Pierś z kurczaka pieczona|Pechuga de pollo asada|Blanc de poulet rôti|Petto di pollo arrosto|Peito de frango assado
+chicken_breast_stewed|Hähnchenbrust, gekocht|Pierś z kurczaka gotowana|Pechuga de pollo cocida|Blanc de poulet poché|Petto di pollo lesso|Peito de frango cozido
+chicken_thigh_raw|Hähnchenschenkel ohne Haut, roh|Udko z kurczaka bez skóry surowe|Muslo de pollo sin piel crudo|Cuisse de poulet sans peau crue|Coscia di pollo senza pelle cruda|Sobrecoxa de frango sem pele crua
+chicken_thigh_roasted|Hähnchenschenkel, gebraten|Udko z kurczaka pieczone|Muslo de pollo asado|Cuisse de poulet rôtie|Coscia di pollo arrosto|Sobrecoxa de frango assada
+chicken_drumstick_raw|Hähnchenunterkeule, roh|Podudzie z kurczaka surowe|Jamoncito de pollo crudo|Pilon de poulet cru|Fuso di pollo crudo|Coxa de frango crua
+chicken_drumstick_roasted|Hähnchenunterkeule, gebraten|Podudzie z kurczaka pieczone|Jamoncito de pollo asado|Pilon de poulet rôti|Fuso di pollo arrosto|Coxa de frango assada
+chicken_wing_raw|Hähnchenflügel, roh|Skrzydełka z kurczaka surowe|Alitas de pollo crudas|Ailes de poulet crues|Ali di pollo crude|Asa de frango crua
+chicken_wing_roasted|Hähnchenflügel, gebraten|Skrzydełka z kurczaka pieczone|Alitas de pollo asadas|Ailes de poulet rôties|Ali di pollo arrosto|Asa de frango assada
+chicken_whole_raw|Hähnchen mit Haut, roh|Kurczak ze skórą surowy|Pollo con piel crudo|Poulet avec peau cru|Pollo con pelle crudo|Frango com pele cru
+chicken_whole_roasted|Brathähnchen mit Haut|Kurczak pieczony ze skórą|Pollo asado con piel|Poulet rôti avec peau|Pollo arrosto con pelle|Frango assado com pele
+chicken_mince|Hähnchenhackfleisch|Mięso mielone z kurczaka|Carne picada de pollo|Poulet haché|Macinato di pollo|Frango moído
+chicken_liver|Hähnchenleber, roh|Wątróbka drobiowa surowa|Hígado de pollo crudo|Foie de volaille cru|Fegatini di pollo crudi|Fígado de frango cru
+chicken_liver_cooked|Hähnchenleber, geschmort|Wątróbka drobiowa duszona|Hígado de pollo guisado|Foie de volaille mijoté|Fegatini di pollo stufati|Fígado de frango refogado
+chicken_heart_cooked|Hähnchenherzen, gekocht|Serca drobiowe gotowane|Corazones de pollo cocidos|Cœurs de poulet cuits|Cuori di pollo lessi|Coração de frango cozido
+chicken_gizzard|Hähnchenmägen|Żołądki drobiowe|Mollejas de pollo|Gésiers de poulet|Ventrigli di pollo|Moela de frango
+turkey_raw|Putenfleisch, roh|Indyk surowy|Pavo crudo|Dinde crue|Tacchino crudo|Peru cru
+turkey_roasted|Pute, gebraten|Indyk pieczony|Pavo asado|Dinde rôtie|Tacchino arrosto|Peru assado
+turkey_breast_raw|Putenbrust, roh|Filet z indyka|Pechuga de pavo cruda|Filet de dinde cru|Petto di tacchino crudo|Peito de peru cru
+turkey_mince|Putenhackfleisch|Mięso mielone z indyka|Carne picada de pavo|Dinde hachée|Macinato di tacchino|Peru moído
+duck_raw|Ente ohne Haut, roh|Kaczka bez skóry surowa|Pato sin piel crudo|Canard sans peau cru|Anatra senza pelle cruda|Pato sem pele cru
+duck_roasted|Ente, gebraten|Kaczka pieczona|Pato asado|Canard rôti|Anatra arrosto|Pato assado
+goose_roasted|Gans, gebraten|Gęś pieczona|Ganso asado|Oie rôtie|Oca arrosto|Ganso assado
+pork_loin_raw|Schweinelachs, roh|Schab surowy|Lomo de cerdo crudo|Longe de porc crue|Lonza di maiale cruda|Lombo de porco cru
+pork_loin_roasted|Schweinebraten|Schab pieczony|Lomo de cerdo asado|Rôti de porc|Lonza di maiale arrosto|Lombo de porco assado
+pork_tenderloin_raw|Schweinefilet, roh|Polędwiczka wieprzowa surowa|Solomillo de cerdo crudo|Filet mignon de porc cru|Filetto di maiale crudo|Filé mignon suíno cru
+pork_shoulder_raw|Schweineschulter, roh|Łopatka wieprzowa surowa|Paleta de cerdo cruda|Épaule de porc crue|Spalla di maiale cruda|Paleta suína crua
+pork_ham_raw|Schweinekeule, roh|Szynka wieprzowa surowa|Pierna de cerdo cruda|Jambon de porc cru (frais)|Coscia di maiale cruda|Pernil suíno cru
+pork_chop_raw|Schweinekotelett, roh|Kotlet schabowy surowy|Chuleta de cerdo cruda|Côte de porc crue|Braciola di maiale cruda|Bisteca suína crua
+pork_ribs_raw|Schweinerippchen, roh|Żeberka wieprzowe surowe|Costillas de cerdo crudas|Travers de porc crus|Costine di maiale crude|Costelinha suína crua
+pork_belly_raw|Schweinebauch, roh|Boczek surowy|Panceta de cerdo cruda|Poitrine de porc crue|Pancetta di maiale fresca|Barriga de porco crua
+pork_mince|Schweinehackfleisch|Mięso mielone wieprzowe|Carne picada de cerdo|Porc haché|Macinato di maiale|Carne suína moída
+pork_liver|Schweineleber, roh|Wątroba wieprzowa surowa|Hígado de cerdo crudo|Foie de porc cru|Fegato di maiale crudo|Fígado suíno cru
+salo|Rückenspeck, roh|Słonina surowa|Tocino de lomo crudo|Lard gras cru|Lardo fresco|Toucinho cru
+salo_salted|Gesalzener Speck|Słonina solona|Tocino salado|Lard salé|Lardo salato|Toucinho salgado
+lard|Schweineschmalz|Smalec|Manteca de cerdo|Saindoux|Strutto|Banha de porco
+beef_lean_raw|Rindfleisch mager, roh|Wołowina chuda surowa|Ternera magra cruda|Bœuf maigre cru|Manzo magro crudo|Carne bovina magra crua
+beef_raw|Rindfleisch, roh|Wołowina surowa|Carne de vacuno cruda|Bœuf cru|Manzo crudo|Carne bovina crua
+beef_cooked|Rindfleisch, gekocht|Wołowina gotowana|Carne de vacuno cocida|Bœuf cuit|Manzo cotto|Carne bovina cozida
+beef_stew|Rindfleisch, geschmort|Wołowina duszona|Carne de vacuno estofada|Bœuf braisé|Manzo brasato|Carne bovina ensopada
+beef_tenderloin_raw|Rinderfilet, roh|Polędwica wołowa surowa|Solomillo de ternera crudo|Filet de bœuf cru|Filetto di manzo crudo|Filé mignon cru
+beef_brisket_raw|Rinderbrust, roh|Mostek wołowy surowy|Pecho de ternera crudo|Poitrine de bœuf crue|Punta di petto di manzo cruda|Peito bovino cru
+beef_steak_raw|Rindersteak, roh|Stek wołowy surowy|Filete de ternera crudo|Steak de bœuf cru|Bistecca di manzo cruda|Bife de contrafilé cru
+beef_mince_raw|Rinderhackfleisch, roh|Mięso mielone wołowe surowe|Carne picada de ternera cruda|Bœuf haché 15 % cru|Macinato di manzo crudo|Carne moída crua
+beef_mince_lean_raw|Rinderhackfleisch mager, roh|Mięso mielone wołowe chude|Carne picada magra de ternera|Bœuf haché 5 % cru|Macinato di manzo magro|Carne moída magra crua
+beef_mince_cooked|Rinderhackfleisch, gebraten|Mięso mielone wołowe smażone|Carne picada de ternera salteada|Bœuf haché poêlé|Macinato di manzo in padella|Carne moída refogada
+beef_liver_cooked|Rinderleber, gebraten|Wątroba wołowa smażona|Hígado de ternera frito|Foie de bœuf poêlé|Fegato di manzo in padella|Fígado bovino frito
+beef_tongue_cooked|Rinderzunge, gekocht|Ozór wołowy gotowany|Lengua de ternera cocida|Langue de bœuf cuite|Lingua di manzo lessa|Língua bovina cozida
+beef_heart|Rinderherz, roh|Serce wołowe surowe|Corazón de ternera crudo|Cœur de bœuf cru|Cuore di manzo crudo|Coração bovino cru
+veal_raw|Kalbfleisch, roh|Cielęcina surowa|Ternera lechal cruda|Veau cru|Vitello crudo|Vitela crua
+lamb_mince|Lammhackfleisch|Mięso mielone jagnięce|Carne picada de cordero|Agneau haché|Macinato di agnello|Carne moída de cordeiro
+ham_cooked|Kochschinken|Szynka gotowana|Jamón cocido|Jambon cuit|Prosciutto cotto|Presunto cozido
+bacon|Bacon, roh|Bekon surowy|Beicon crudo|Bacon cru|Bacon crudo|Bacon cru
+bacon_fried|Bacon, gebraten|Bekon smażony|Beicon frito|Bacon poêlé|Bacon croccante|Bacon frito
+sausage_boiled|Fleischwurst|Mortadela (kiełbasa parzona)|Mortadela|Mortadelle|Mortadella|Mortadela
+sausage_smoked|Polnische Räucherwurst|Kiełbasa wędzona|Salchicha polaca ahumada|Saucisse polonaise fumée|Salsiccia polacca affumicata|Linguiça polonesa defumada
+salami|Salami|Salami|Salami|Salami|Salame|Salame
+frankfurters|Wiener Würstchen|Parówki|Salchichas de Frankfurt|Saucisses de Francfort|Würstel|Salsicha
+sausage_raw|Bratwurst, roh|Kiełbasa biała surowa|Salchicha fresca de cerdo|Saucisse de porc crue|Salsiccia fresca|Linguiça de porco crua
+liver_pate|Leberpastete|Pasztet z wątróbki|Paté de hígado|Pâté de foie|Paté di fegato|Patê de fígado
+chicken_pate|Geflügelleberpastete|Pasztet drobiowy|Paté de hígado de pollo|Pâté de foie de volaille|Paté di fegatini di pollo|Patê de fígado de frango
+canned_meat|Frühstücksfleisch|Konserwa mięsna|Carne enlatada|Viande en conserve|Carne in scatola|Carne enlatada
+salmon_raw|Lachs, roh|Łosoś surowy|Salmón crudo|Saumon cru|Salmone crudo|Salmão cru
+salmon_cooked|Lachs, gegart|Łosoś pieczony|Salmón al horno|Saumon cuit|Salmone cotto|Salmão assado
+salmon_smoked|Räucherlachs|Łosoś wędzony|Salmón ahumado|Saumon fumé|Salmone affumicato|Salmão defumado
+salmon_pink_raw|Buckellachs, roh|Gorbusza surowa|Salmón rosado crudo|Saumon rose cru|Salmone rosa crudo|Salmão rosa cru
+salmon_canned|Buckellachs aus der Dose|Gorbusza w puszce|Salmón rosado en lata|Saumon rose en conserve|Salmone rosa in scatola|Salmão rosa enlatado
+trout_raw|Regenbogenforelle, roh|Pstrąg tęczowy surowy|Trucha arcoíris cruda|Truite arc-en-ciel crue|Trota iridea cruda|Truta arco-íris crua
+cod_raw|Kabeljau, roh|Dorsz surowy|Bacalao fresco crudo|Cabillaud cru|Merluzzo crudo|Bacalhau fresco cru
+cod_cooked|Kabeljau, gegart|Dorsz pieczony|Bacalao fresco al horno|Cabillaud cuit|Merluzzo cotto|Bacalhau fresco assado
+pollock_raw|Alaska-Seelachs, roh|Mintaj surowy|Abadejo de Alaska crudo|Colin d'Alaska cru|Pollack d'Alaska crudo|Polaca do Alasca crua
+pollock_cooked|Alaska-Seelachs, gegart|Mintaj pieczony|Abadejo de Alaska al horno|Colin d'Alaska cuit|Pollack d'Alaska cotto|Polaca do Alasca assada
+hake_raw|Wittling, roh|Morszczuk surowy|Merluza cruda|Merlan cru|Nasello crudo|Pescada crua
+haddock_raw|Schellfisch, roh|Plamiak surowy|Eglefino crudo|Églefin cru|Eglefino crudo|Hadoque cru
+herring_raw|Hering, roh|Śledź świeży|Arenque fresco|Hareng cru|Aringa fresca|Arenque fresco
+herring_salted|Eingelegter Hering|Śledź marynowany|Arenque en escabeche|Hareng mariné|Aringa marinata|Arenque em conserva
+herring_smoked|Räucherhering|Śledź wędzony|Arenque ahumado|Hareng fumé|Aringa affumicata|Arenque defumado
+mackerel_raw|Makrele, roh|Makrela surowa|Caballa cruda|Maquereau cru|Sgombro crudo|Cavala crua
+mackerel_salted|Gesalzene Makrele|Makrela solona|Caballa en salazón|Maquereau salé|Sgombro salato|Cavala salgada
+carp_raw|Karpfen, roh|Karp surowy|Carpa cruda|Carpe crue|Carpa cruda|Carpa crua
+carp_cooked|Karpfen, gegart|Karp smażony|Carpa cocinada|Carpe cuite|Carpa cotta|Carpa cozida
+pike_raw|Hecht, roh|Szczupak surowy|Lucio crudo|Brochet cru|Luccio crudo|Lúcio cru
+perch_raw|Barsch, roh|Okoń surowy|Perca cruda|Perche crue|Pesce persico crudo|Perca crua
+sea_bass_raw|Wolfsbarsch, roh|Labraks surowy|Lubina cruda|Bar cru|Branzino crudo|Robalo cru
+tilapia_raw|Tilapia, roh|Tilapia surowa|Tilapia cruda|Tilapia cru|Tilapia cruda|Tilápia crua
+flounder_raw|Flunder, roh|Flądra surowa|Platija cruda|Flet cru|Passera cruda|Linguado cru
+halibut_raw|Heilbutt, roh|Halibut surowy|Fletán crudo|Flétan cru|Halibut crudo|Halibute cru
+catfish_raw|Wels, roh|Sum surowy|Bagre crudo|Poisson-chat cru|Pesce gatto crudo|Bagre cru
+tuna_raw|Thunfisch, roh|Tuńczyk świeży|Atún fresco|Thon cru|Tonno fresco|Atum fresco
+tuna_canned_water|Thunfisch im eigenen Saft|Tuńczyk w sosie własnym|Atún al natural|Thon au naturel|Tonno al naturale|Atum em água
+tuna_canned_oil|Thunfisch in Öl|Tuńczyk w oleju|Atún en aceite|Thon à l'huile|Tonno sott'olio|Atum em óleo
+sardines_oil|Sardinen in Öl|Sardynki w oleju|Sardinas en aceite|Sardines à l'huile|Sardine sott'olio|Sardinha em óleo
+sardines_tomato|Sardinen in Tomatensauce|Sardynki w sosie pomidorowym|Sardinas en tomate|Sardines à la tomate|Sardine al pomodoro|Sardinha em molho de tomate
+anchovy_oil|Sardellen in Öl|Anchois w oleju|Anchoas en aceite|Anchois à l'huile|Acciughe sott'olio|Anchovas em óleo
+caviar_red|Kaviar|Kawior|Caviar|Caviar|Caviale|Caviar
+shrimp_raw|Garnelen, roh|Krewetki surowe|Gambas crudas|Crevettes crues|Gamberi crudi|Camarão cru
+shrimp_cooked|Garnelen, gekocht|Krewetki gotowane|Gambas cocidas|Crevettes cuites|Gamberi cotti|Camarão cozido
+squid_raw|Tintenfisch, roh|Kalmary surowe|Calamar crudo|Calmar cru|Calamari crudi|Lula crua
+mussels_cooked|Miesmuscheln, gekocht|Małże gotowane|Mejillones cocidos|Moules cuites|Cozze cotte|Mexilhões cozidos
+crab_canned|Krabbenfleisch aus der Dose|Krab w puszce|Cangrejo en lata|Crabe en conserve|Granchio in scatola|Caranguejo enlatado
+fish_sticks|Fischstäbchen|Paluszki rybne|Palitos de pescado|Bâtonnets de poisson pané|Bastoncini di pesce|Empanado de peixe
+crab_sticks|Surimi|Paluszki krabowe (surimi)|Palitos de cangrejo (surimi)|Surimi|Surimi|Kani kama
+potato_raw|Kartoffeln, roh|Ziemniaki surowe|Patatas crudas|Pommes de terre crues|Patate crude|Batata crua
+potato_boiled|Kartoffeln, gekocht|Ziemniaki gotowane|Patatas cocidas|Pommes de terre à l'eau|Patate lesse|Batata cozida
+potato_baked|Ofenkartoffeln|Ziemniaki pieczone|Patatas asadas|Pommes de terre au four|Patate al forno|Batata assada
+potato_mashed|Kartoffelpüree|Purée ziemniaczane|Puré de patatas|Purée de pommes de terre|Purè di patate|Purê de batata
+sweet_potato|Süßkartoffel|Batat|Boniato|Patate douce|Patata dolce|Batata-doce
+carrot|Karotten, roh|Marchew surowa|Zanahoria cruda|Carottes crues|Carote crude|Cenoura crua
+carrot_boiled|Karotten, gekocht|Marchew gotowana|Zanahoria cocida|Carottes cuites|Carote lesse|Cenoura cozida
+beet|Rote Bete, roh|Burak surowy|Remolacha cruda|Betterave crue|Barbabietola cruda|Beterraba crua
+beet_boiled|Rote Bete, gekocht|Burak gotowany|Remolacha cocida|Betterave cuite|Barbabietola cotta|Beterraba cozida
+cabbage|Weißkohl, roh|Kapusta biała surowa|Repollo crudo|Chou blanc cru|Cavolo cappuccio crudo|Repolho cru
+cabbage_boiled|Weißkohl, gekocht|Kapusta gotowana|Repollo cocido|Chou blanc cuit|Cavolo cappuccio cotto|Repolho cozido
+cabbage_napa|Chinakohl, gekocht|Kapusta pekińska gotowana|Col china cocida|Chou chinois cuit|Cavolo cinese cotto|Acelga chinesa cozida
+sauerkraut|Sauerkraut|Kapusta kiszona|Chucrut|Choucroute|Crauti|Chucrute
+cauliflower|Blumenkohl, roh|Kalafior surowy|Coliflor cruda|Chou-fleur cru|Cavolfiore crudo|Couve-flor crua
+cauliflower_boiled|Blumenkohl, gekocht|Kalafior gotowany|Coliflor cocida|Chou-fleur cuit|Cavolfiore lesso|Couve-flor cozida
+broccoli|Brokkoli, roh|Brokuły surowe|Brócoli crudo|Brocoli cru|Broccoli crudi|Brócolis cru
+broccoli_boiled|Brokkoli, gekocht|Brokuły gotowane|Brócoli cocido|Brocoli cuit|Broccoli lessi|Brócolis cozido
+brussels_sprouts|Rosenkohl|Brukselka|Coles de Bruselas|Choux de Bruxelles|Cavolini di Bruxelles|Couve-de-bruxelas
+kohlrabi|Kohlrabi|Kalarepa|Colinabo|Chou-rave|Cavolo rapa|Couve-rábano
+onion|Zwiebel|Cebula|Cebolla|Oignon|Cipolla|Cebola
+onion_green|Frühlingszwiebeln|Dymka|Cebolleta|Oignon nouveau|Cipollotto|Cebolinha
+leek|Lauch|Por|Puerro|Poireau|Porro|Alho-poró
+garlic|Knoblauch|Czosnek|Ajo|Ail|Aglio|Alho
+tomato|Tomate|Pomidor|Tomate|Tomate|Pomodoro|Tomate
+tomato_cherry|Kirschtomaten|Pomidorki koktajlowe|Tomates cherry|Tomates cerises|Pomodorini ciliegino|Tomate-cereja
+tomato_canned|Tomaten aus der Dose|Pomidory z puszki|Tomate en conserva|Tomates en conserve|Pomodori pelati|Tomate pelado em lata
+tomato_paste|Tomatenmark|Koncentrat pomidorowy|Concentrado de tomate|Concentré de tomate|Concentrato di pomodoro|Extrato de tomate
+tomato_sauce|Tomatensauce|Sos pomidorowy|Salsa de tomate|Sauce tomate|Salsa di pomodoro|Molho de tomate
+ketchup|Ketchup|Ketchup|Kétchup|Ketchup|Ketchup|Ketchup
+sun_dried_tomatoes|Getrocknete Tomaten in Öl|Suszone pomidory w oleju|Tomates secos en aceite|Tomates séchées à l'huile|Pomodori secchi sott'olio|Tomate seco em óleo
+cucumber|Gurke|Ogórek|Pepino|Concombre|Cetriolo|Pepino
+pickles|Gewürzgurken|Ogórki konserwowe|Pepinillos en vinagre|Cornichons|Cetriolini sott'aceto|Picles de pepino
+pepper_red|Rote Paprika|Papryka czerwona|Pimiento rojo|Poivron rouge|Peperone rosso|Pimentão vermelho
+pepper_green|Grüne Paprika|Papryka zielona|Pimiento verde|Poivron vert|Peperone verde|Pimentão verde
+pepper_yellow|Gelbe Paprika|Papryka żółta|Pimiento amarillo|Poivron jaune|Peperone giallo|Pimentão amarelo
+chili|Chilischote|Papryczka chili|Chile rojo picante|Piment rouge|Peperoncino|Pimenta-malagueta
+zucchini|Zucchini, roh|Cukinia surowa|Calabacín crudo|Courgette crue|Zucchine crude|Abobrinha crua
+zucchini_cooked|Zucchini, gegart|Cukinia duszona|Calabacín cocido|Courgette cuite|Zucchine cotte|Abobrinha cozida
+pumpkin|Kürbis|Dynia|Calabaza|Citrouille|Zucca|Abóbora
+butternut|Butternut-Kürbis|Dynia piżmowa|Calabaza butternut|Courge butternut|Zucca butternut|Abóbora-menina
+eggplant|Aubergine, roh|Bakłażan surowy|Berenjena cruda|Aubergine crue|Melanzana cruda|Berinjela crua
+eggplant_cooked|Aubergine, gegart|Bakłażan duszony|Berenjena cocida|Aubergine cuite|Melanzana cotta|Berinjela cozida
+spinach|Spinat|Szpinak|Espinacas|Épinards|Spinaci|Espinafre
+lettuce|Blattsalat|Sałata liściowa|Lechuga de hoja|Laitue|Lattuga|Alface
+romaine|Römersalat|Sałata rzymska|Lechuga romana|Laitue romaine|Lattuga romana|Alface-romana
+iceberg|Eisbergsalat|Sałata lodowa|Lechuga iceberg|Laitue iceberg|Lattuga iceberg|Alface-americana
+arugula|Rucola|Rukola|Rúcula|Roquette|Rucola|Rúcula
+parsley|Petersilie|Natka pietruszki|Perejil|Persil|Prezzemolo|Salsa
+dill|Dill|Koperek|Eneldo|Aneth|Aneto|Endro
+cilantro|Koriandergrün|Kolendra świeża|Cilantro|Coriandre fraîche|Coriandolo fresco|Coentro
+basil|Basilikum|Bazylia|Albahaca|Basilic|Basilico|Manjericão
+radish|Radieschen|Rzodkiewka|Rábano|Radis|Ravanelli|Rabanete
+celery|Staudensellerie|Seler naciowy|Apio|Céleri branche|Sedano|Aipo
+turnip|Speiserübe|Rzepa|Nabo|Navet|Rapa|Nabo
+parsnip|Pastinake|Pasternak|Chirivía|Panais|Pastinaca|Pastinaca
+ginger|Ingwer|Imbir|Jengibre|Gingembre|Zenzero|Gengibre
+asparagus|Spargel|Szparagi|Espárragos|Asperges|Asparagi|Aspargos
+corn_raw|Zuckermais, roh|Kukurydza świeża|Maíz dulce crudo|Maïs doux cru|Mais dolce crudo|Milho-verde cru
+corn_canned|Mais aus der Dose|Kukurydza konserwowa|Maíz dulce en lata|Maïs doux en conserve|Mais dolce in scatola|Milho-verde em lata
+peas_green|Grüne Erbsen, roh|Groszek zielony surowy|Guisantes crudos|Petits pois crus|Piselli freschi|Ervilha fresca
+peas_green_cooked|Grüne Erbsen, gekocht|Groszek zielony gotowany|Guisantes cocidos|Petits pois cuits|Piselli cotti|Ervilha cozida
+green_beans|Grüne Bohnen, roh|Fasolka szparagowa surowa|Judías verdes crudas|Haricots verts crus|Fagiolini crudi|Vagem crua
+green_beans_cooked|Grüne Bohnen, gekocht|Fasolka szparagowa gotowana|Judías verdes cocidas|Haricots verts cuits|Fagiolini cotti|Vagem cozida
+mixed_vegetables|Mischgemüse, gekocht|Mieszanka warzywna gotowana|Menestra de verduras cocida|Macédoine de légumes cuite|Verdure miste cotte|Seleta de legumes cozida
+mushrooms_white|Champignons, roh|Pieczarki surowe|Champiñones crudos|Champignons de Paris crus|Champignon crudi|Cogumelo-de-paris cru
+mushrooms_fried|Champignons, gebraten|Pieczarki smażone|Champiñones salteados|Champignons de Paris sautés|Champignon saltati|Cogumelo-de-paris salteado
+mushrooms_oyster|Austernpilze|Boczniaki|Setas de ostra|Pleurotes|Funghi pleurotus|Shimeji
+mushrooms_shiitake|Shiitake|Shiitake|Setas shiitake|Shiitaké|Funghi shiitake|Shiitake
+mushrooms_chanterelle|Pfifferlinge|Kurki|Rebozuelos|Girolles|Finferli|Cantarelo
+mushrooms_crimini|Braune Champignons|Pieczarki brązowe|Champiñones portobello|Champignons bruns|Champignon cremini|Cogumelo portobello
+avocado|Avocado|Awokado|Aguacate|Avocat|Avocado|Abacate
+olives_black|Schwarze Oliven|Oliwki czarne|Aceitunas negras|Olives noires|Olive nere|Azeitonas pretas
+olives_green|Grüne Oliven|Oliwki zielone|Aceitunas verdes|Olives vertes|Olive verdi|Azeitonas verdes
+tofu|Tofu|Tofu|Tofu|Tofu|Tofu|Tofu
+edamame|Edamame|Edamame|Edamame|Edamame|Edamame|Edamame
+seaweed|Seetang (Kelp)|Wodorosty (kelp)|Alga kelp|Algue kombu|Alga kombu|Alga kombu
+apple|Apfel|Jabłko|Manzana|Pomme|Mela|Maçã
+pear|Birne|Gruszka|Pera|Poire|Pera|Pera
+banana|Banane|Banan|Plátano|Banane|Banana|Banana
+orange|Orange|Pomarańcza|Naranja|Orange|Arancia|Laranja
+mandarin|Mandarine|Mandarynka|Mandarina|Mandarine|Mandarino|Tangerina
+lemon|Zitrone|Cytryna|Limón|Citron|Limone|Limão-siciliano
+grapefruit|Grapefruit|Grejpfrut|Pomelo|Pamplemousse|Pompelmo|Toranja
+grapes|Weintrauben|Winogrona|Uvas|Raisin|Uva|Uva
+peach|Pfirsich|Brzoskwinia|Melocotón|Pêche|Pesca|Pêssego
+nectarine|Nektarine|Nektarynka|Nectarina|Nectarine|Pesca noce|Nectarina
+apricot|Aprikose|Morela|Albaricoque|Abricot|Albicocca|Damasco
+plum|Pflaume|Śliwka|Ciruela|Prune|Prugna|Ameixa
+cherry_sweet|Süßkirschen|Czereśnie|Cerezas|Cerises|Ciliegie|Cerejas
+cherry_sour|Sauerkirschen|Wiśnie|Guindas|Griottes|Amarene|Ginjas
+strawberry|Erdbeeren|Truskawki|Fresas|Fraises|Fragole|Morangos
+raspberry|Himbeeren|Maliny|Frambuesas|Framboises|Lamponi|Framboesas
+blueberry|Heidelbeeren|Borówki|Arándanos|Myrtilles|Mirtilli|Mirtilos
+blackberry|Brombeeren|Jeżyny|Moras|Mûres|More|Amoras
+currant_black|Schwarze Johannisbeeren|Czarna porzeczka|Grosellas negras|Cassis|Ribes nero|Groselha-preta
+currant_red|Rote Johannisbeeren|Czerwona porzeczka|Grosellas rojas|Groseilles rouges|Ribes rosso|Groselha-vermelha
+gooseberry|Stachelbeeren|Agrest|Uva espina|Groseilles à maquereau|Uva spina|Groselha-espinhosa
+cranberry|Cranberrys|Żurawina|Arándanos rojos|Canneberges|Mirtilli rossi|Cranberry
+mulberry|Maulbeeren|Morwa|Moras de morera|Mûres de mûrier|Gelsi|Amora de amoreira
+watermelon|Wassermelone|Arbuz|Sandía|Pastèque|Anguria|Melancia
+melon|Cantaloupe-Melone|Melon kantalupa|Melón cantalupo|Melon cantaloup|Melone cantalupo|Melão cantaloupe
+melon_honeydew|Honigmelone|Melon miodowy|Melón verde|Melon miel|Melone bianco|Melão
+kiwi|Kiwi|Kiwi|Kiwi|Kiwi|Kiwi|Kiwi
+pineapple|Ananas|Ananas|Piña|Ananas|Ananas|Abacaxi
+mango|Mango|Mango|Mango|Mangue|Mango|Manga
+pomegranate|Granatapfel|Granat|Granada|Grenade|Melagrana|Romã
+persimmon|Kaki|Kaki (persymona)|Caqui|Kaki|Cachi|Caqui
+fig|Feige, frisch|Figa świeża|Higo fresco|Figue fraîche|Fico fresco|Figo fresco
+quince|Quitte|Pigwa|Membrillo|Coing|Mela cotogna|Marmelo
+feijoa|Feijoa|Feijoa|Feijoa|Feijoa|Feijoa|Feijoa
+dried_apricots|Getrocknete Aprikosen|Suszone morele|Orejones de albaricoque|Abricots secs|Albicocche secche|Damasco seco
+prunes|Trockenpflaumen|Suszone śliwki|Ciruelas pasas|Pruneaux|Prugne secche|Ameixa seca
+raisins|Rosinen|Rodzynki|Pasas|Raisins secs|Uvetta|Uva-passa
+dates|Datteln|Daktyle|Dátiles|Dattes|Datteri|Tâmaras
+dried_figs|Getrocknete Feigen|Suszone figi|Higos secos|Figues sèches|Fichi secchi|Figo seco
+applesauce|Apfelmus, ungesüßt|Mus jabłkowy bez cukru|Compota de manzana sin azúcar|Compote de pommes sans sucre|Purea di mele senza zucchero|Purê de maçã sem açúcar
+walnuts|Walnüsse|Orzechy włoskie|Nueces|Noix|Noci|Nozes
+almonds|Mandeln|Migdały|Almendras|Amandes|Mandorle|Amêndoas
+hazelnuts|Haselnüsse|Orzechy laskowe|Avellanas|Noisettes|Nocciole|Avelãs
+cashews|Cashewkerne|Orzechy nerkowca|Anacardos|Noix de cajou|Anacardi|Castanha-de-caju
+peanuts|Erdnüsse, roh|Orzeszki ziemne surowe|Cacahuetes crudos|Cacahuètes crues|Arachidi crude|Amendoim cru
+peanuts_roasted|Erdnüsse, geröstet|Orzeszki ziemne prażone|Cacahuetes tostados|Cacahuètes grillées|Arachidi tostate|Amendoim torrado
+pistachios|Pistazien, geröstet und gesalzen|Pistacje prażone solone|Pistachos tostados con sal|Pistaches grillées salées|Pistacchi tostati salati|Pistache torrado e salgado
+macadamia|Macadamianüsse|Orzechy makadamia|Nueces de macadamia|Noix de macadamia|Noci di macadamia|Macadâmia
+coconut|Kokosnuss|Kokos|Coco|Noix de coco|Cocco|Coco
+coconut_flakes|Kokosraspeln, gesüßt|Wiórki kokosowe słodzone|Coco rallado azucarado|Noix de coco râpée sucrée|Cocco grattugiato zuccherato|Coco ralado adoçado
+sunflower_seeds|Sonnenblumenkerne|Pestki słonecznika|Pipas de girasol peladas|Graines de tournesol|Semi di girasole|Sementes de girassol
+sunflower_seeds_roasted|Sonnenblumenkerne, geröstet und gesalzen|Pestki słonecznika prażone solone|Pipas de girasol tostadas con sal|Graines de tournesol grillées salées|Semi di girasole tostati salati|Sementes de girassol torradas e salgadas
+pumpkin_seeds|Kürbiskerne|Pestki dyni|Pipas de calabaza|Graines de courge|Semi di zucca|Sementes de abóbora
+sesame|Sesam|Sezam|Sésamo|Graines de sésame|Semi di sesamo|Gergelim
+chia|Chiasamen|Nasiona chia|Semillas de chía|Graines de chia|Semi di chia|Sementes de chia
+flax|Leinsamen|Siemię lniane|Semillas de lino|Graines de lin|Semi di lino|Linhaça
+peanut_butter|Erdnussbutter|Masło orzechowe|Crema de cacahuete|Beurre de cacahuète|Burro di arachidi|Pasta de amendoim
+oil_sunflower|Sonnenblumenöl|Olej słonecznikowy|Aceite de girasol|Huile de tournesol|Olio di semi di girasole|Óleo de girassol
+oil_olive|Olivenöl|Oliwa z oliwek|Aceite de oliva|Huile d'olive|Olio d'oliva|Azeite de oliva
+oil_canola|Rapsöl|Olej rzepakowy|Aceite de colza|Huile de colza|Olio di colza|Óleo de canola
+oil_coconut|Kokosöl|Olej kokosowy|Aceite de coco|Huile de coco|Olio di cocco|Óleo de coco
+oil_sesame|Sesamöl|Olej sezamowy|Aceite de sésamo|Huile de sésame|Olio di sesamo|Óleo de gergelim
+oil_flax|Leinöl|Olej lniany|Aceite de lino|Huile de lin|Olio di lino|Óleo de linhaça
+margarine|Margarine|Margaryna|Margarina|Margarine|Margarina|Margarina
+mayonnaise|Mayonnaise|Majonez|Mayonesa|Mayonnaise|Maionese|Maionese
+mayonnaise_light|Mayonnaise, fettreduziert|Majonez light|Mayonesa ligera|Mayonnaise allégée|Maionese leggera|Maionese light
+mustard|Senf|Musztarda|Mostaza|Moutarde|Senape|Mostarda
+soy_sauce|Sojasauce|Sos sojowy|Salsa de soja|Sauce soja|Salsa di soia|Molho de soja
+horseradish|Meerrettich|Chrzan|Rábano picante|Raifort|Rafano|Raiz-forte
+pesto|Pesto|Pesto|Pesto|Pesto|Pesto|Pesto
+teriyaki|Teriyaki-Sauce|Sos teriyaki|Salsa teriyaki|Sauce teriyaki|Salsa teriyaki|Molho teriyaki
+dressing_italian|Italian Dressing|Sos włoski do sałatek|Aliño italiano|Vinaigrette italienne|Condimento italiano per insalata|Molho italiano para salada
+dressing_caesar|Caesar-Dressing|Sos cezar|Salsa César|Sauce César|Salsa Caesar|Molho Caesar
+vinegar|Essig|Ocet|Vinagre|Vinaigre|Aceto|Vinagre
+vinegar_balsamic|Balsamico-Essig|Ocet balsamiczny|Vinagre balsámico|Vinaigre balsamique|Aceto balsamico|Vinagre balsâmico
+hummus|Hummus|Hummus|Hummus|Houmous|Hummus|Homus
+sugar|Zucker|Cukier|Azúcar|Sucre|Zucchero|Açúcar
+sugar_brown|Brauner Zucker|Cukier brązowy|Azúcar moreno|Sucre roux|Zucchero di canna|Açúcar mascavo
+powdered_sugar|Puderzucker|Cukier puder|Azúcar glas|Sucre glace|Zucchero a velo|Açúcar de confeiteiro
+honey|Honig|Miód|Miel|Miel|Miele|Mel
+jam|Konfitüre|Dżem|Mermelada|Confiture|Confettura|Geleia
+marmalade_orange|Orangenmarmelade|Marmolada pomarańczowa|Mermelada de naranja|Marmelade d'orange|Marmellata di arance|Geleia de laranja
+maple_syrup|Ahornsirup|Syrop klonowy|Jarabe de arce|Sirop d'érable|Sciroppo d'acero|Xarope de bordo
+chocolate_milk|Milchschokolade|Czekolada mleczna|Chocolate con leche|Chocolat au lait|Cioccolato al latte|Chocolate ao leite
+chocolate_dark|Zartbitterschokolade 70–85 %|Czekolada gorzka 70–85 %|Chocolate negro 70-85 %|Chocolat noir 70-85 %|Cioccolato fondente 70-85 %|Chocolate amargo 70-85 %
+chocolate_dark_50|Zartbitterschokolade 50 %|Czekolada deserowa 50 %|Chocolate negro 50 %|Chocolat noir 50 %|Cioccolato fondente 50 %|Chocolate meio amargo 50 %
+cocoa_powder|Kakaopulver, ungesüßt|Kakao w proszku|Cacao en polvo sin azúcar|Cacao en poudre non sucré|Cacao amaro in polvere|Cacau em pó
+marshmallow|Marshmallows|Pianki marshmallow|Nubes (malvaviscos)|Guimauves|Marshmallow|Marshmallow
+halva|Halva|Chałwa|Halva|Halva|Halva|Halva
+caramel_candy|Karamellbonbons|Karmelki|Caramelos blandos|Caramels mous|Caramelle mou|Bala de caramelo
+hard_candy|Bonbons|Landrynki|Caramelos duros|Bonbons durs|Caramelle dure|Bala dura
+gummies|Fruchtgummi|Żelki|Gominolas|Bonbons gélifiés|Caramelle gommose|Bala de goma
+cookies_butter|Butterkekse|Ciastka maślane|Galletas de mantequilla|Biscuits au beurre|Biscotti al burro|Biscoito amanteigado
+cookies_oatmeal|Haferkekse|Ciastka owsiane|Galletas de avena|Biscuits à l'avoine|Biscotti all'avena|Biscoito de aveia
+cookies_choc_chip|Chocolate Chip Cookies|Ciastka z czekoladą|Galletas con pepitas de chocolate|Cookies aux pépites de chocolat|Biscotti con gocce di cioccolato|Cookie com gotas de chocolate
+cake_sponge|Biskuitkuchen|Biszkopt|Bizcocho|Génoise|Pan di Spagna|Pão de ló
+cake_pound|Rührkuchen|Babka piaskowa|Bizcocho de mantequilla|Quatre-quarts|Plumcake|Bolo inglês
+cake_chocolate|Schokoladentorte|Tort czekoladowy|Tarta de chocolate|Gâteau au chocolat glacé|Torta al cioccolato|Bolo de chocolate com cobertura
+doughnut|Donut, glasiert|Pączek z lukrem|Dónut glaseado|Donut glacé|Ciambella glassata|Donut com cobertura
+pie_apple|Apfelkuchen|Szarlotka|Tarta de manzana|Tarte aux pommes|Torta di mele|Torta de maçã
+puff_pastry|Blätterteig, gebacken|Ciasto francuskie pieczone|Hojaldre horneado|Pâte feuilletée cuite|Pasta sfoglia cotta|Massa folhada assada
+danish_cheese|Plunder mit Quarkfüllung|Drożdżówka z serem|Bollo danés de queso|Viennoiserie au fromage|Danese al formaggio|Folhado de queijo
+cinnamon_roll|Zimtschnecke|Bułka cynamonowa|Rollo de canela|Roulé à la cannelle|Girella alla cannella|Rolinho de canela
+muffin|Blaubeermuffin|Muffin jagodowy|Muffin de arándanos|Muffin aux myrtilles|Muffin ai mirtilli|Muffin de mirtilo
+waffles|Waffeln|Gofry|Gofres|Gaufres|Waffle|Waffles
+pancakes|Pfannkuchen|Naleśniki|Tortitas|Pancakes|Pancake|Panquecas
+french_toast|Arme Ritter|Tosty francuskie|Torrijas|Pain perdu|French toast|Rabanada
+pudding_chocolate|Schokoladenpudding|Budyń czekoladowy|Natillas de chocolate|Crème dessert au chocolat|Budino al cioccolato|Pudim de chocolate
+gelatin_dessert|Götterspeise|Galaretka|Gelatina|Gelée dessert|Gelatina dolce|Gelatina
+sherbet|Orangensorbet|Sorbet pomarańczowy|Sorbete de naranja|Sorbet à l'orange|Sorbetto all'arancia|Sorbet de laranja
+chips|Kartoffelchips|Chipsy ziemniaczane|Patatas fritas de bolsa|Chips|Patatine in sacchetto|Batata chips
+corn_chips|Maischips|Chipsy kukurydziane|Nachos de maíz|Chips de maïs|Chips di mais|Salgadinho de milho
+popcorn|Popcorn|Popcorn|Palomitas|Pop-corn nature|Popcorn|Pipoca
+popcorn_oil|Popcorn mit Öl|Popcorn z olejem|Palomitas con aceite|Pop-corn à l'huile|Popcorn con olio|Pipoca com óleo
+pretzels|Salzbrezeln|Precelki|Pretzels|Bretzels|Pretzel|Pretzels
+granola_bar|Müsliriegel|Baton zbożowy|Barrita de cereales|Barre de céréales|Barretta ai cereali|Barra de cereal
+trail_mix|Studentenfutter|Mieszanka studencka|Mezcla de frutos secos|Mélange de fruits secs|Mix di frutta secca|Mix de castanhas
+granola|Knuspermüsli|Granola|Granola|Granola|Granola|Granola
+corn_flakes|Cornflakes|Płatki kukurydziane|Copos de maíz|Corn flakes|Corn flakes|Flocos de milho
+coffee|Kaffee, schwarz|Kawa czarna|Café solo|Café noir|Caffè nero|Café preto
+espresso|Espresso|Espresso|Café expreso|Expresso|Caffè espresso|Café expresso
+coffee_instant|Instantkaffee|Kawa rozpuszczalna|Café soluble|Café soluble|Caffè solubile|Café solúvel
+tea_black|Schwarzer Tee|Herbata czarna|Té negro|Thé noir|Tè nero|Chá preto
+tea_green|Grüner Tee|Herbata zielona|Té verde|Thé vert|Tè verde|Chá verde
+cocoa_drink|Heiße Schokolade|Kakao z mlekiem|Chocolate caliente|Chocolat chaud|Cioccolata calda|Chocolate quente
+juice_orange|Orangensaft|Sok pomarańczowy|Zumo de naranja|Jus d'orange|Succo d'arancia|Suco de laranja
+juice_apple|Apfelsaft|Sok jabłkowy|Zumo de manzana|Jus de pomme|Succo di mela|Suco de maçã
+juice_tomato|Tomatensaft|Sok pomidorowy|Zumo de tomate|Jus de tomate|Succo di pomodoro|Suco de tomate
+juice_grape|Traubensaft|Sok winogronowy|Zumo de uva|Jus de raisin|Succo d'uva|Suco de uva
+juice_vegetable|Gemüsesaft|Sok warzywny|Zumo de verduras|Jus de légumes|Succo di verdure|Suco de legumes
+cranberry_drink|Cranberry-Nektar|Napój żurawinowy|Bebida de arándano rojo|Boisson à la canneberge|Bevanda al mirtillo rosso|Néctar de cranberry
+cola|Cola|Cola|Refresco de cola|Cola|Cola|Refrigerante de cola
+lemonade_soda|Zitronenlimonade|Lemoniada gazowana|Refresco de lima-limón|Limonade gazeuse|Gassosa|Refrigerante de limão
+energy_drink|Energydrink|Napój energetyczny|Bebida energética|Boisson énergisante|Bevanda energetica|Bebida energética
+water|Wasser|Woda|Agua|Eau|Acqua|Água
+soy_milk|Sojadrink|Napój sojowy|Bebida de soja|Boisson au soja|Bevanda di soia|Bebida de soja
+almond_milk|Mandeldrink, ungesüßt|Napój migdałowy bez cukru|Bebida de almendra sin azúcar|Boisson aux amandes sans sucre|Bevanda di mandorla senza zucchero|Bebida de amêndoa sem açúcar
+rice_milk|Reisdrink|Napój ryżowy|Bebida de arroz|Boisson au riz|Bevanda di riso|Bebida de arroz
+protein_powder|Whey-Proteinpulver|Białko serwatkowe|Proteína de suero en polvo|Protéine de lactosérum|Proteine del siero in polvere|Whey protein
+beer|Bier|Piwo|Cerveza|Bière|Birra|Cerveja
+beer_light|Leichtbier|Piwo lekkie|Cerveza ligera|Bière légère|Birra leggera|Cerveja light
+wine_red|Rotwein|Wino czerwone|Vino tinto|Vin rouge|Vino rosso|Vinho tinto
+wine_white|Weißwein|Wino białe|Vino blanco|Vin blanc|Vino bianco|Vinho branco
+wine_sweet|Dessertwein, süß|Wino deserowe słodkie|Vino dulce|Vin doux|Vino da dessert|Vinho de sobremesa
+vodka|Wodka 40 %|Wódka 40 %|Vodka 40 %|Vodka 40 %|Vodka 40 %|Vodca 40 %
+dumplings_potato|Piroggen mit Kartoffeln|Pierogi ruskie|Pierogi de patata|Pierogi aux pommes de terre|Pierogi di patate|Pierogi de batata
+potato_pancakes|Kartoffelpuffer|Placki ziemniaczane|Tortitas de patata|Galettes de pommes de terre|Frittelle di patate|Panquecas de batata
+fries|Pommes frites|Frytki|Patatas fritas|Frites|Patatine fritte|Batata frita
+fries_oven|Backofen-Pommes|Frytki z piekarnika|Patatas fritas al horno|Frites au four|Patatine al forno|Batata frita de forno
+pizza_cheese|Käsepizza|Pizza z serem|Pizza de queso|Pizza au fromage|Pizza al formaggio|Pizza de queijo
+pizza_meat|Pizza mit Fleisch und Gemüse|Pizza z mięsem i warzywami|Pizza de carne y verduras|Pizza viande et légumes|Pizza con carne e verdure|Pizza de carne e legumes
+hamburger|Hamburger|Hamburger|Hamburguesa|Hamburger|Hamburger|Hambúrguer
+cheeseburger|Cheeseburger|Cheeseburger|Hamburguesa con queso|Cheeseburger|Cheeseburger|Cheeseburger
+nuggets|Chicken Nuggets|Nuggetsy z kurczaka|Nuggets de pollo|Nuggets de poulet|Nuggets di pollo|Nuggets de frango
+chicken_breaded|Paniertes Hähnchen|Kurczak w panierce|Pollo empanado|Poulet pané|Pollo impanato|Frango empanado
+meatballs|Fleischbällchen|Klopsiki|Albóndigas|Boulettes de viande|Polpette|Almôndegas
+mac_cheese|Makkaroni mit Käse|Makaron z serem|Macarrones con queso|Macaronis au fromage|Maccheroni al formaggio|Macarrão com queijo
+lasagna|Käselasagne|Lasagne z serem|Lasaña de queso|Lasagnes au fromage|Lasagne al formaggio|Lasanha de queijo
+spaghetti_meatballs|Spaghetti mit Fleischbällchen|Spaghetti z klopsikami|Espaguetis con albóndigas|Spaghettis aux boulettes de viande|Spaghetti con polpette|Espaguete com almôndegas
+tortellini|Käse-Tortellini|Tortellini z serem|Tortellini de queso|Tortellinis au fromage|Tortellini al formaggio|Tortellini de queijo
+fried_rice|Gebratener Reis|Ryż smażony|Arroz frito|Riz sauté|Riso saltato|Arroz frito
+chili_con_carne|Chili con Carne|Chili con carne|Chili con carne|Chili con carne|Chili con carne|Chili com carne
+beef_stew_canned|Rindfleischeintopf|Gulasz wołowy|Estofado de ternera|Ragoût de bœuf|Spezzatino di manzo|Ensopado de carne
+pasta_fresh|Frische Pasta|Makaron świeży|Pasta fresca|Pâtes fraîches|Pasta fresca|Massa fresca
+cottage_cheese_veg|Hüttenkäse mit Gemüse|Serek wiejski z warzywami|Queso cottage con verduras|Cottage cheese aux légumes|Fiocchi di latte con verdure|Queijo cottage com legumes
+cornbread|Maisbrot|Chleb kukurydziany|Pan de maíz|Pain de maïs|Pane di mais|Pão de milho
+potato_hash_brown|Rösti|Ziemniaki smażone (hash brown)|Patatas hash brown|Pommes de terre rissolées|Patate rosolate (hash brown)|Batata rosti
+gravy_mushroom|Pilzsauce|Sos grzybowy|Salsa de champiñones|Sauce aux champignons|Salsa ai funghi|Molho de cogumelos
+spice_black_pepper|Schwarzer Pfeffer|Pieprz czarny|Pimienta negra|Poivre noir|Pepe nero|Pimenta-do-reino
+spice_paprika|Paprikapulver|Papryka mielona|Pimentón|Paprika|Paprika|Páprica
+spice_cinnamon|Zimt|Cynamon|Canela|Cannelle|Cannella|Canela
+salt|Salz|Sól|Sal|Sel|Sale|Sal
+cornstarch|Maisstärke|Skrobia kukurydziana|Maicena|Fécule de maïs|Amido di mais|Amido de milho
+gelatin|Gelatinepulver|Żelatyna|Gelatina en polvo|Gélatine en poudre|Gelatina in polvere|Gelatina em pó

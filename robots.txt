@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yondaime0.github.io/fullo-site/sitemap.xml
